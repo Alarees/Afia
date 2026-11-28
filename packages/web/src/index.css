@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── المتغيرات الأساسية ── */
+:root {
+  --color-primary:    #0B7B6B;
+  --color-primary-light: #d0f0ea;
+  --color-primary-dark:  #075548;
+  --color-bg:         #ffffff;
+  --color-bg-soft:    #f7f9f8;
+  --color-text:       #1a2e2a;
+  --color-text-muted: #6b8a83;
+  --color-border:     #e2edeb;
+  --font-main:        'Cairo', sans-serif;
+  --font-body:        'IBM Plex Arabic', sans-serif;
+  --radius:           0.75rem;
+  --shadow-card:      0 2px 12px rgba(11,123,107,0.08);
+  --shadow-elevated:  0 8px 32px rgba(11,123,107,0.12);
+}
+
+/* ── الأساس ── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  direction: rtl;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-main);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* ── Leaflet داخل الموقع ── */
+.leaflet-container {
+  font-family: var(--font-body) !important;
+  border-radius: var(--radius);
+}
+
+/* ── مكونات مشتركة ── */
+@layer components {
+
+  /* بطاقة */
+  .card {
+    @apply bg-white rounded-2xl border border-teal-100 shadow-sm transition-shadow duration-200;
+    box-shadow: var(--shadow-card);
+  }
+  .card:hover {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  /* زر رئيسي */
+  .btn-primary {
+    @apply bg-teal-500 text-white font-cairo font-semibold px-5 py-2.5 rounded-xl
+           hover:bg-teal-600 active:bg-teal-700 transition-colors duration-150
+           focus:outline-none focus:ring-2 focus:ring-teal-400 focus:ring-offset-2;
+  }
+
+  /* زر ثانوي */
+  .btn-outline {
+    @apply border-2 border-teal-500 text-teal-600 font-cairo font-semibold px-5 py-2.5 rounded-xl
+           hover:bg-teal-50 transition-colors duration-150
+           focus:outline-none focus:ring-2 focus:ring-teal-400 focus:ring-offset-2;
+  }
+
+  /* زر شفاف */
+  .btn-ghost {
+    @apply text-teal-600 font-cairo font-medium px-4 py-2 rounded-xl
+           hover:bg-teal-50 transition-colors duration-150;
+  }
+
+  /* حقل إدخال */
+  .input {
+    @apply w-full bg-white border border-teal-100 rounded-xl px-4 py-3
+           text-gray-800 placeholder-gray-400
+           focus:outline-none focus:ring-2 focus:ring-teal-400 focus:border-transparent
+           transition duration-150;
+    font-family: var(--font-body);
+  }
+
+  /* شارة التخصص */
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium;
+  }
+  .badge-teal   { @apply bg-teal-50  text-teal-700  border border-teal-200; }
+  .badge-green  { @apply bg-green-50 text-green-700 border border-green-200; }
+  .badge-red    { @apply bg-red-50   text-red-700   border border-red-200; }
+  .badge-gray   { @apply bg-gray-100 text-gray-600  border border-gray-200; }
+  .badge-purple { @apply bg-purple-50 text-purple-700 border border-purple-200; }
+
+  /* عنوان قسم */
+  .section-title {
+    @apply font-cairo font-bold text-xl text-gray-800 mb-4;
+  }
+
+  /* شبكة البطاقات */
+  .cards-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4;
+  }
+
+  /* شريط التحميل */
+  .skeleton {
+    @apply animate-pulse bg-teal-50 rounded-xl;
+  }
+}
+
+/* ── RTL Leaflet fixes ── */
+.leaflet-right { left: 10px; right: auto; }
+.leaflet-left  { right: 10px; left: auto; }

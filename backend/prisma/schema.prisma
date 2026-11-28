@@ -1,0 +1,225 @@
+// prisma/schema.prisma
+// عافية — مخطط قاعدة البيانات
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ══════════════════════════════════════
+// المستخدمون
+// ══════════════════════════════════════
+model User {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  phone     String?
+  password  String
+  role      UserRole @default(PUBLIC)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // العلاقات
+  submittedListings Listing[] @relation("SubmittedBy")
+  reviewedListings  Listing[] @relation("ReviewedBy")
+
+  @@map("users")
+}
+
+enum UserRole {
+  ADMIN
+  PUBLIC
+}
+
+// ══════════════════════════════════════
+// الولايات (18 ولاية سودانية)
+// ══════════════════════════════════════
+model State {
+  id     String @id @default(cuid())
+  nameAr String @map("name_ar")
+  nameEn String @map("name_en")
+
+  cities   City[]
+  listings Listing[]
+
+  @@map("states")
+}
+
+// ══════════════════════════════════════
+// المدن / المحليات
+// ══════════════════════════════════════
+model City {
+  id      String @id @default(cuid())
+  nameAr  String @map("name_ar")
+  nameEn  String @map("name_en")
+  stateId String @map("state_id")
+
+  state    State     @relation(fields: [stateId], references: [id])
+  listings Listing[]
+
+  @@map("cities")
+}
+
+// ══════════════════════════════════════
+// الفهرس الرئيسي (مراكز + صيدليات)
+// ══════════════════════════════════════
+model Listing {
+  id          String          @id @default(cuid())
+  name        String
+  logoUrl     String?         @map("logo_url")
+  phone       String?
+  category    ListingCategory
+  address     String?
+  schedule    Json?  // {"days":["السبت"],"timeFrom":"08:00","timeTo":"22:00"}
+
+  // الموقع الجغرافي (من النقر على الخريطة)
+  lat         Float?
+  lng         Float?
+
+  // التصنيف الجغرافي
+  stateId     String?  @map("state_id")
+  cityId      String?  @map("city_id")
+
+  // حالة الطلب
+  status      ListingStatus @default(PENDING)
+
+  // من أضافه ومن راجعه
+  submittedById String?   @map("submitted_by_id")
+  reviewedById  String?   @map("reviewed_by_id")
+  reviewNote    String?   @map("review_note")
+  reviewedAt    DateTime? @map("reviewed_at")
+
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  // العلاقات
+  state       State?      @relation(fields: [stateId], references: [id])
+  city        City?       @relation(fields: [cityId], references: [id])
+  submittedBy User?       @relation("SubmittedBy", fields: [submittedById], references: [id])
+  reviewedBy  User?       @relation("ReviewedBy", fields: [reviewedById], references: [id])
+  promotions  Promotion[]
+  clinics     Clinic[]
+
+  @@map("listings")
+}
+
+enum ListingCategory {
+  HEALTH_CENTER  // مركز صحي
+  HOSPITAL       // مستشفى
+  PHARMACY       // صيدلية
+}
+
+enum ListingStatus {
+  PENDING   // معلّق — بانتظار المراجعة
+  APPROVED  // مقبول — يظهر في الموقع
+  REJECTED  // مرفوض
+}
+
+// ══════════════════════════════════════
+// التخصصات الطبية (Enum مشترك)
+// ══════════════════════════════════════
+enum MedicalSpecialty {
+  GENERAL        // طب عمومي
+  INTERNAL       // الباطنية
+  SURGERY        // الجراحة العامة
+  OBSTETRICS     // النساء والتوليد
+  DENTISTRY      // طب الأسنان
+  PEDIATRICS     // طب الأطفال
+  ORTHOPEDICS    // العظام والمفاصل
+  CARDIOLOGY     // القلب والأوعية
+  DERMATOLOGY    // الجلدية
+  OPHTHALMOLOGY  // طب العيون
+  ENT            // الأنف والأذن والحنجرة
+  NEUROLOGY      // الأعصاب
+  PSYCHIATRY     // الطب النفسي
+  UROLOGY        // المسالك البولية
+  RADIOLOGY      // الأشعة
+  LABORATORY     // المختبر والتحاليل
+  EMERGENCY      // الطوارئ
+}
+
+// ══════════════════════════════════════
+// العيادات
+// ══════════════════════════════════════
+model Clinic {
+  id        String         @id @default(cuid())
+  listingId String         @map("listing_id")
+  name      String
+  specialty MedicalSpecialty
+  createdAt DateTime       @default(now()) @map("created_at")
+  updatedAt DateTime       @updatedAt @map("updated_at")
+
+  listing       Listing         @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  clinicDoctors ClinicDoctor[]
+
+  @@map("clinics")
+}
+
+// ══════════════════════════════════════
+// الأطباء
+// ══════════════════════════════════════
+model Doctor {
+  id        String           @id @default(cuid())
+  name      String
+  phone     String?
+  specialty MedicalSpecialty
+  createdAt DateTime         @default(now()) @map("created_at")
+  updatedAt DateTime         @updatedAt @map("updated_at")
+
+  clinicDoctors ClinicDoctor[]
+
+  @@map("doctors")
+}
+
+// ══════════════════════════════════════
+// ربط الطبيب بالعيادة + جدول مواعيده
+// schedule مثال:
+// {
+//   "days": ["السبت", "الأحد", "الاثنين"],
+//   "timeFrom": "08:00",
+//   "timeTo": "14:00"
+// }
+// ══════════════════════════════════════
+model ClinicDoctor {
+  id        String   @id @default(cuid())
+  clinicId  String   @map("clinic_id")
+  doctorId  String   @map("doctor_id")
+  schedule  Json?
+  createdAt DateTime @default(now()) @map("created_at")
+
+  clinic Clinic @relation(fields: [clinicId], references: [id], onDelete: Cascade)
+  doctor Doctor @relation(fields: [doctorId], references: [id], onDelete: Cascade)
+
+  @@unique([clinicId, doctorId])
+  @@map("clinic_doctors")
+}
+
+// ══════════════════════════════════════
+// العروض والإعلانات
+// ══════════════════════════════════════
+model Promotion {
+  id          String        @id @default(cuid())
+  listingId   String        @map("listing_id")
+  title       String
+  description String?
+  imageUrl    String?       @map("image_url")
+  type        PromotionType @default(FREE)
+  isActive    Boolean       @default(true) @map("is_active")
+  startDate   DateTime?     @map("start_date")
+  endDate     DateTime?     @map("end_date")
+  createdAt   DateTime      @default(now()) @map("created_at")
+  updatedAt   DateTime      @updatedAt @map("updated_at")
+
+  listing Listing @relation(fields: [listingId], references: [id], onDelete: Cascade)
+
+  @@map("promotions")
+}
+
+enum PromotionType {
+  FREE  // مجاني — يضيفه الأدمن أو المركز
+  PAID  // مدفوع — يضيفه الأدمن فقط، يظهر في موضع مميز
+}
