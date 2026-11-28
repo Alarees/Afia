@@ -1,5 +1,6 @@
 // src/components/layout/Footer.tsx
 import { Link } from 'react-router-dom'
+import Logo from '@/components/common/Logo'
 
 export default function Footer() {
   return (
@@ -9,7 +10,7 @@ export default function Footer() {
 
           {/* عن عافية */}
           <div>
-            <h3 className="font-cairo font-bold text-teal-700 text-lg mb-3">عافية</h3>
+            <div className="mb-3"><Logo className="h-8" color="#0B7B6B" /></div>
             <p className="text-sm text-gray-500 font-ibm leading-relaxed">
               دليلك الصحي الشامل في السودان. ابحث عن أقرب مركز صحي، مستشفى، أو صيدلية في ولايتك.
             </p>

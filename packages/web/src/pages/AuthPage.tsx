@@ -4,6 +4,7 @@ import { useNavigate, Link } from 'react-router-dom'
 import { isValidEmail, isValidSudanesePhone, isValidPassword, VALIDATION_MESSAGES } from '@/shared/index'
 import { authApi } from '@/lib/api'
 import { useAuthStore } from '@/store/auth.store'
+import Logo from '@/components/common/Logo'
 
 type Tab = 'login' | 'register'
 
@@ -72,7 +73,7 @@ export default function AuthPage() {
         {/* الشعار */}
         <div className="text-center mb-8">
           <Link to="/" className="inline-block">
-            <span className="font-cairo font-extrabold text-4xl text-teal-600">عافية</span>
+            <Logo className="h-14" color="#0B7B6B" />
           </Link>
           <p className="text-gray-400 font-ibm text-sm mt-2">
             {tab === 'login' ? 'أهلاً بعودتك' : 'انضم إلى دليل عافية'}

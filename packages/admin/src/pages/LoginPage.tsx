@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { authApi } from '@/lib/api'
 import { useAuthStore } from '@/store/auth.store'
+import Logo from '@/components/common/Logo'
 
 export default function LoginPage() {
   const navigate = useNavigate()
@@ -38,7 +39,7 @@ export default function LoginPage() {
 
         {/* الشعار */}
         <div className="text-center mb-8">
-          <span className="font-cairo font-extrabold text-4xl text-teal-400">عافية</span>
+          <div className="flex justify-center"><Logo className="h-14" color="#2DD4BF" /></div>
           <p className="text-gray-500 font-ibm text-sm mt-1">لوحة إدارة النظام</p>
         </div>
 

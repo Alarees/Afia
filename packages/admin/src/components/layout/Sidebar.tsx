@@ -1,6 +1,7 @@
 // src/components/layout/Sidebar.tsx
 import { NavLink, useNavigate } from 'react-router-dom'
 import { useAuthStore } from '@/store/auth.store'
+import Logo from '@/components/common/Logo'
 
 const NAV = [
   { to: '/dashboard',    icon: '📊', label: 'الإحصائيات' },
@@ -23,7 +24,7 @@ export default function Sidebar({ pendingCount }: Props) {
 
       {/* الشعار */}
       <div className="px-5 py-5 border-b border-gray-800">
-        <span className="font-cairo font-extrabold text-2xl text-teal-400">عافية</span>
+        <Logo className="h-8" color="#2DD4BF" />
         <p className="text-xs text-gray-500 font-ibm mt-0.5">لوحة الإدارة</p>
       </div>
 
