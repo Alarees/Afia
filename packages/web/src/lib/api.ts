@@ -10,7 +10,10 @@ import {
   Promotion,
 } from '@/shared/index'
 
-const BASE = '/api/v1'
+// في التطوير: '' ويُوجَّه /api عبر proxy في Vite.
+// في الإنتاج: يُضبط VITE_API_URL على رابط الـ API (مثال: https://api.afyh.io)
+const API_ORIGIN = (import.meta.env.VITE_API_URL ?? '').replace(/\/$/, '')
+const BASE = `${API_ORIGIN}/api/v1`
 
 function getToken() {
   return localStorage.getItem('accessToken')
