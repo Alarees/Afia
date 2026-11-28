@@ -46,13 +46,13 @@ export default function HomePage() {
           </p>
 
           {/* شريط البحث */}
-          <form onSubmit={handleSearch} className="bg-white rounded-2xl p-2 flex gap-2 shadow-xl max-w-2xl mx-auto">
+          <form onSubmit={handleSearch} className="w-full bg-white rounded-2xl p-2 flex flex-col sm:flex-row gap-2 shadow-xl max-w-2xl mx-auto min-w-0">
             {/* تبديل الفئة */}
-            <div className="flex bg-gray-100 rounded-xl p-1 shrink-0">
+            <div className="flex bg-gray-100 rounded-xl p-1 w-full sm:w-auto sm:shrink-0">
               <button
                 type="button"
                 onClick={() => setCategory('health')}
-                className={`px-3 py-1.5 rounded-lg text-sm font-cairo transition-colors ${
+                className={`flex-1 sm:flex-none px-3 py-2 sm:py-1.5 rounded-lg text-sm font-cairo transition-colors ${
                   category === 'health' ? 'bg-teal-500 text-white shadow' : 'text-gray-500 hover:text-gray-700'
                 }`}
               >
@@ -61,7 +61,7 @@ export default function HomePage() {
               <button
                 type="button"
                 onClick={() => setCategory('pharmacy')}
-                className={`px-3 py-1.5 rounded-lg text-sm font-cairo transition-colors ${
+                className={`flex-1 sm:flex-none px-3 py-2 sm:py-1.5 rounded-lg text-sm font-cairo transition-colors ${
                   category === 'pharmacy' ? 'bg-teal-500 text-white shadow' : 'text-gray-500 hover:text-gray-700'
                 }`}
               >
@@ -73,10 +73,10 @@ export default function HomePage() {
               value={searchText}
               onChange={(e) => setSearchText(e.target.value)}
               placeholder="ابحث باسم المكان أو الطبيب..."
-              className="flex-1 px-4 py-2 text-gray-800 bg-transparent outline-none font-ibm text-sm"
+              className="w-full sm:flex-1 min-w-0 px-4 py-2.5 sm:py-2 text-gray-800 bg-transparent outline-none font-ibm text-sm"
             />
 
-            <button type="submit" className="btn-primary shrink-0">
+            <button type="submit" className="btn-primary w-full sm:w-auto sm:shrink-0 py-2.5 sm:py-2">
               بحث
             </button>
           </form>

@@ -1,6 +1,7 @@
 // src/components/layout/Navbar.tsx
 import { Link, useNavigate, useLocation } from 'react-router-dom'
 import { useAuthStore } from '@/store/auth.store'
+import Logo from '@/components/common/Logo'
 
 export default function Navbar() {
   const { isAuth, isAdmin, user, logout } = useAuthStore()
@@ -15,11 +16,9 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
 
           {/* الشعار */}
-          <Link to="/" className="flex items-center gap-2 shrink-0">
-            <span className="font-cairo font-extrabold text-2xl text-teal-600 tracking-tight">
-              عافية
-            </span>
-            <span className="hidden sm:inline text-xs text-teal-400 font-ibm mt-1">
+          <Link to="/" className="flex items-center gap-3 shrink-0" aria-label="عافية — الصفحة الرئيسية">
+            <Logo className="h-9 sm:h-10" />
+            <span className="hidden sm:inline text-xs text-teal-400 font-ibm">
               afyh.io
             </span>
           </Link>
