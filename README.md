@@ -16,7 +16,7 @@
 
 ```bash
 npm install
-cp backend/.env.example backend/.env     # عدّل القيم (أسرار JWT، Cloudinary، قاعدة البيانات)
+cp backend/.env.example backend/.env     # عدّل القيم (أسرار JWT، Cloudflare R2، قاعدة البيانات)
 npm run db:migrate
 npm run db:seed                          # يطبع كلمة مرور المدير إن لم تُحدد ADMIN_PASSWORD
 npm run dev                              # backend:5000 · web:5173 · admin:5174

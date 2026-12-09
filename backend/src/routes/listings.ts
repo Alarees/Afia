@@ -1,9 +1,10 @@
 // src/routes/listings.ts
-import { Router, Response } from 'express'
+import { Router, Response, NextFunction } from 'express'
 import { body, query, validationResult } from 'express-validator'
 import { prisma } from '../config/database'
 import { authenticate, requireAdmin, optionalAuth, AuthRequest } from '../middleware/auth'
 import { uploadLogo } from '../middleware/upload'
+import { deleteFromR2 } from '../config/r2'
 import { ListingCategory, ListingStatus } from '@prisma/client'
 import { isAvailableNow } from '../utils/schedule'
 import { parsePagination, parseEnum, safeJsonParse, isValidSchedule } from '../utils/validate'
@@ -230,6 +231,9 @@ router.put(
     if (!existing) return res.status(404).json({ message: 'المكان غير موجود' })
 
     const logoUrl = (req.file as Express.Multer.File & { path: string })?.path ?? existing.logoUrl
+    if (req.file && existing.logoUrl && existing.logoUrl !== logoUrl) {
+      deleteFromR2(existing.logoUrl).catch((e) => console.error('R2 delete failed:', e))
+    }
 
     // قائمة بيضاء بالحقول المسموح تعديلها (بدل تمرير req.body كاملاً إلى Prisma)
     const b = req.body
@@ -274,18 +278,24 @@ router.delete('/:id', authenticate, requireAdmin, async (req, res: Response) => 
 export default router
 
 // ── PUT /listings/my/:id — تعديل مكان من قِبل المستخدم (صاحب الطلب فقط)
+// فحص الملكية يسبق الرفع حتى لا يُخزَّن ملف في R2 لطلب مرفوض
+async function requireListingOwner(req: AuthRequest, res: Response, next: NextFunction) {
+  const listing = await prisma.listing.findUnique({ where: { id: req.params.id } })
+  if (!listing) return res.status(404).json({ message: 'المكان غير موجود' })
+  if (listing.submittedById !== req.user!.id && req.user!.role !== 'ADMIN') {
+    return res.status(403).json({ message: 'غير مصرح بتعديل هذا المكان' })
+  }
+  next()
+}
+
 router.put(
   '/my/:id',
   authenticate,
+  requireListingOwner,
   uploadLogo.single('logo'),
   async (req: AuthRequest, res: Response) => {
     const listing = await prisma.listing.findUnique({ where: { id: req.params.id } })
     if (!listing) return res.status(404).json({ message: 'المكان غير موجود' })
-
-    // فقط صاحب الطلب أو الأدمن
-    if (listing.submittedById !== req.user!.id && req.user!.role !== 'ADMIN') {
-      return res.status(403).json({ message: 'غير مصرح بتعديل هذا المكان' })
-    }
 
     const logoUrl = (req.file as Express.Multer.File & { path: string })?.path ?? listing.logoUrl
     let schedule: object | undefined
