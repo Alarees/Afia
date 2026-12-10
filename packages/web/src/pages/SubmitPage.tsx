@@ -61,6 +61,7 @@ export default function SubmitPage() {
     if (!form.name || !form.category || !form.stateId) { setError('يرجى ملء الحقول الإلزامية'); return }
     if (!form.cityId) { setError('المدينة / المحلية مطلوبة'); return }
     if (!form.lat || !form.lng) { setError('يرجى تحديد الموقع على الخريطة'); return }
+    if (!/^(09|01)\d{8}$/.test(form.phone)) { setError('رقم الهاتف غير صالح، يجب أن يبدأ بـ 09 أو 01 ويتكون من 10 أرقام'); return }
 
     setLoading(true); setError('')
     try {

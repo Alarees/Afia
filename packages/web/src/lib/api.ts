@@ -42,7 +42,11 @@ async function upload<T>(path: string, form: FormData): Promise<T> {
     body: form,
   })
   const data = await res.json().catch(() => ({}))
-  if (!res.ok) throw { status: res.status, message: data?.message }
+  if (!res.ok) throw {
+    status: res.status,
+    message: data?.message ?? data?.errors?.[0]?.msg ?? 'حدث خطأ، يرجى المحاولة مجدداً',
+    errors: data?.errors,
+  }
   return data
 }
 
