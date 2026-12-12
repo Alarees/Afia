@@ -1,3 +1,5 @@
+import { useDocumentMeta } from '../lib/useDocumentMeta'
+import { listingPath } from '../lib/listingPath'
 // src/pages/ClinicsPage.tsx
 import { useState } from 'react'
 import { useSearchParams, Link } from 'react-router-dom'
@@ -13,6 +15,7 @@ import {
 import { clinicsApi, searchApi } from '@/lib/api'
 
 export default function ClinicsPage() {
+  useDocumentMeta('العيادات حسب التخصص — عافية')
   const [params, setParams] = useSearchParams()
   const specialty  = (params.get('specialty') as MedicalSpecialty) || undefined
   const stateId    = params.get('stateId')    || ''
@@ -161,7 +164,7 @@ export default function ClinicsPage() {
                 </div>
                 <div className="flex-1 min-w-0">
                   <Link
-                    to={`/listing/${listing.id}`}
+                    to={listingPath(listing)}
                     className="font-cairo font-bold text-gray-800 hover:text-teal-600 transition-colors"
                   >
                     {listing.name}
@@ -171,7 +174,7 @@ export default function ClinicsPage() {
                   </p>
                 </div>
                 <Link
-                  to={`/listing/${listing.id}`}
+                  to={listingPath(listing)}
                   className="btn-ghost text-sm shrink-0"
                 >
                   تفاصيل المركز ←

@@ -1,3 +1,5 @@
+import { idFromParam } from '../lib/listingPath'
+import { useDocumentMeta } from '../lib/useDocumentMeta'
 // src/pages/ListingDetailPage.tsx
 import { useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
@@ -12,7 +14,8 @@ import { useAuthStore } from '@/store/auth.store'
 import MapView from '@/components/common/MapView'
 
 export default function ListingDetailPage() {
-  const { id } = useParams<{ id: string }>()
+  const { id: idParam = '' } = useParams<{ id: string }>()
+  const id = idFromParam(idParam)
   const { isAuth, user } = useAuthStore()
   const qc = useQueryClient()
 
@@ -42,6 +45,10 @@ export default function ListingDetailPage() {
     onError: (err: any) => setPromoError(err.message ?? 'حدث خطأ'),
   })
 
+  useDocumentMeta(
+    listing ? `${listing.name} — ${listing.city?.nameAr ?? listing.state?.nameAr ?? 'السودان'} — عافية` : 'عافية',
+    listing ? `${listing.name}: ${listing.category === 'PHARMACY' ? 'صيدلية' : listing.category === 'HOSPITAL' ? 'مستشفى' : 'مركز صحي'} في ${listing.city?.nameAr ?? listing.state?.nameAr ?? 'السودان'}.` : undefined
+  )
   if (isLoading) return (
     <div className="max-w-4xl mx-auto px-4 py-10 space-y-4">
       <div className="skeleton h-32 rounded-2xl" />

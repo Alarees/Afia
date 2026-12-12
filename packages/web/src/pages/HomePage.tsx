@@ -1,3 +1,4 @@
+import { useDocumentMeta } from '../lib/useDocumentMeta'
 // src/pages/HomePage.tsx
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
@@ -8,6 +9,7 @@ import ListingCard from '@/components/common/ListingCard'
 import SpecialtyGrid from '@/components/common/SpecialtyGrid'
 
 export default function HomePage() {
+  useDocumentMeta('عافية — الدليل الصحي السوداني')
   const navigate = useNavigate()
   const [searchText, setSearchText] = useState('')
   const [category,   setCategory]   = useState<'health' | 'pharmacy'>('health')

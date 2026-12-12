@@ -1,3 +1,4 @@
+import { listingPath } from '../../lib/listingPath'
 // src/components/common/ListingCard.tsx
 import { Link } from 'react-router-dom'
 import { ListingInList } from '@/shared/index'
@@ -11,7 +12,7 @@ export default function ListingCard({ listing }: Props) {
   const isOpen = listing.isAvailableNow
 
   return (
-    <Link to={`/listing/${listing.id}`} className="card block p-4 hover:border-teal-300 group">
+    <Link to={listingPath(listing)} className="card block p-4 hover:border-teal-300 group">
 
       {/* الشعار والاسم */}
       <div className="flex items-start gap-3 mb-3">

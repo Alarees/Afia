@@ -1,3 +1,4 @@
+import { useDocumentMeta } from '../lib/useDocumentMeta'
 // src/pages/SubmitPage.tsx
 import { useState, useEffect, useRef } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
@@ -7,6 +8,7 @@ import { listingsApi, searchApi, publicDoctorsApi } from '@/lib/api'
 import { useAuthStore } from '@/store/auth.store'
 
 export default function SubmitPage() {
+  useDocumentMeta('إضافة مكان — عافية')
   const { isAuth } = useAuthStore()
   const navigate   = useNavigate()
   const mapRef     = useRef<HTMLDivElement>(null)

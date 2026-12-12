@@ -1,3 +1,5 @@
+import { useDocumentMeta } from '../lib/useDocumentMeta'
+import { listingPath } from '../lib/listingPath'
 // src/pages/MySubmissionsPage.tsx
 import { useState, useEffect, useRef } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
@@ -14,6 +16,7 @@ const STATUS_STYLE = {
 } as const
 
 export default function MySubmissionsPage() {
+  useDocumentMeta('إضافاتي — عافية')
   const { isAuth } = useAuthStore()
   const navigate   = useNavigate()
   const qc         = useQueryClient()
@@ -185,7 +188,7 @@ export default function MySubmissionsPage() {
                     {/* أزرار الإجراءات */}
                     <div className="flex flex-wrap gap-2 mt-3">
                       {listing.status === 'APPROVED' && (
-                        <Link to={`/listing/${listing.id}`}
+                        <Link to={listingPath(listing)}
                           className="text-xs text-teal-600 hover:text-teal-700 font-cairo font-semibold px-3 py-1.5 bg-teal-50 rounded-lg border border-teal-200">
                           عرض الصفحة ←
                         </Link>

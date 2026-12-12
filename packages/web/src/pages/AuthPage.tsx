@@ -1,3 +1,4 @@
+import { useDocumentMeta } from '../lib/useDocumentMeta'
 // src/pages/AuthPage.tsx
 import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
@@ -9,6 +10,7 @@ import Logo from '@/components/common/Logo'
 type Tab = 'login' | 'register'
 
 export default function AuthPage() {
+  useDocumentMeta('تسجيل الدخول — عافية')
   const navigate  = useNavigate()
   const { setAuth } = useAuthStore()
   const [tab, setTab] = useState<Tab>('login')

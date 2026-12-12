@@ -59,6 +59,20 @@ const MIME = {
 }
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
+function slugify(name) {
+  return String(name ?? '').normalize('NFKC').trim()
+    .replace(/[\s_]+/g, '-')
+    .replace(/[^\p{L}\p{N}\p{M}-]+/gu, '')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 80)
+    .replace(/-$/, '')
+}
+const listingPathFor = (l) => {
+  const s = slugify(l.name)
+  return `/listing/${encodeURIComponent(l.id)}${s ? '-' + encodeURIComponent(s) : ''}`
+}
+const safeDecode = (v) => { try { return decodeURIComponent(v) } catch { return v } }
 const clip = (s, n = 160) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s)
 
 async function fetchJson(url) {
@@ -87,8 +101,11 @@ function renderPage({ status = 200, title, description, canonical, index, image,
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     canonical && `<meta property="og:url" content="${esc(canonical)}" />`,
-    `<meta property="og:image" content="${esc(image || `${SITE}/logo.svg`)}" />`,
-    `<meta name="twitter:card" content="summary" />`,
+    `<meta property="og:image" content="${esc(image || `${SITE}/og-image.png`)}" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:image" content="${esc(image || `${SITE}/og-image.png`)}" />`,
     jsonLd && `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>`,
   ].filter(Boolean).join('\n    ')
 
@@ -135,8 +152,9 @@ function listingJsonLd(l, canonical) {
   return data
 }
 
-async function renderListing(id) {
-  const canonical = `${SITE}/listing/${encodeURIComponent(id)}`
+async function renderListing(param, pathname) {
+  const id = param.split('-')[0]
+  if (!/^[A-Za-z0-9]{1,64}$/.test(id)) return renderNotFound()
   let res
   try {
     res = await fetchJson(`${API}/api/v1/listings/${encodeURIComponent(id)}`)
@@ -157,6 +175,11 @@ async function renderListing(id) {
     })
   }
   const l = res.data
+  const canonicalPath = listingPathFor(l)
+  // الرابط غير المطابق (بلا اسم أو باسم قديم) يُحوَّل بـ301 إلى الرابط الرسمي
+  if (safeDecode(pathname) !== safeDecode(canonicalPath)) return { redirect: canonicalPath }
+
+  const canonical = `${SITE}${canonicalPath}`
   const place = l.city?.nameAr || l.state?.nameAr || 'السودان'
   const kind = CATEGORY_AR[l.category] || 'منشأة صحية'
   const title = `${l.name} — ${kind} في ${place} — عافية`
@@ -167,7 +190,7 @@ async function renderListing(id) {
     description,
     canonical,
     index: true,
-    image: l.logoUrl,
+    image: l.logoUrl || undefined,
     jsonLd: listingJsonLd(l, canonical),
   })
 }
@@ -193,7 +216,7 @@ async function buildSitemap() {
     const list = res.data?.data ?? []
     for (const l of list) {
       urls.push({
-        loc: `${SITE}/listing/${encodeURIComponent(l.id)}`,
+        loc: `${SITE}${listingPathFor(l)}`,
         lastmod: typeof l.updatedAt === 'string' ? l.updatedAt.slice(0, 10) : undefined,
       })
     }
@@ -272,8 +295,12 @@ const server = http.createServer(async (req, res) => {
       const canonical = `${SITE}${pathname === '/' ? '/' : pathname}`
       page = renderPage({ ...m, canonical: m.index ? canonical : undefined })
     } else if (/^\/listing\/[^/]+\/?$/.test(pathname)) {
-      const id = pathname.replace(/^\/listing\//, '').replace(/\/$/, '')
-      page = await renderListing(decodeURIComponent(id))
+      const param = safeDecode(pathname.replace(/^\/listing\//, '').replace(/\/$/, ''))
+      page = await renderListing(param, pathname.replace(/\/$/, ''))
+      if (page.redirect) {
+        res.writeHead(301, { location: `${SITE}${page.redirect}`, 'cache-control': 'public, max-age=3600' })
+        return res.end()
+      }
     } else {
       page = renderNotFound()
     }

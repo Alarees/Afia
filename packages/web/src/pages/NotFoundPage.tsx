@@ -1,7 +1,9 @@
+import { useDocumentMeta } from '../lib/useDocumentMeta'
 // src/pages/NotFoundPage.tsx
 import { Link, useNavigate } from 'react-router-dom'
 
 export default function NotFoundPage() {
+  useDocumentMeta('الصفحة غير موجودة — عافية')
   const navigate = useNavigate()
 
   return (

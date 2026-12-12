@@ -1,3 +1,4 @@
+import { useDocumentMeta } from '../lib/useDocumentMeta'
 // src/pages/ListingsPage.tsx
 import { useState, useEffect } from 'react'
 import { useSearchParams } from 'react-router-dom'
@@ -12,6 +13,7 @@ interface Props {
 }
 
 export default function ListingsPage({ category }: Props) {
+  useDocumentMeta((category === 'pharmacy' ? 'الصيدليات — عافية' : 'المراكز الصحية — عافية'))
   const [params, setParams] = useSearchParams()
   const [selectedId, setSelectedId] = useState<string>()
   const [showMap, setShowMap]       = useState(true)

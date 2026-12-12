@@ -1,3 +1,5 @@
+import { useDocumentMeta } from '../lib/useDocumentMeta'
+import { listingPath } from '../lib/listingPath'
 // src/pages/SearchPage.tsx
 import { useState, useEffect } from 'react'
 import { useSearchParams, Link } from 'react-router-dom'
@@ -6,6 +8,7 @@ import { MedicalSpecialty, SPECIALTY_OPTIONS, WEEK_DAYS, getCategoryIcon, getCat
 import { searchApi } from '@/lib/api'
 
 export default function SearchPage() {
+  useDocumentMeta('نتائج البحث — عافية')
   const [params, setParams] = useSearchParams()
 
   const [q,           setQ]           = useState(params.get('q')           ?? '')
@@ -158,7 +161,7 @@ export default function SearchPage() {
                           {doctor.clinicDoctors.map((cd: any) => (
                             <div key={cd.id} className="mt-2 text-sm">
                               <Link
-                                to={`/listing/${cd.clinic?.listing?.id}`}
+                                to={listingPath({ id: cd.clinic?.listing?.id ?? '', name: cd.clinic?.listing?.name ?? '' })}
                                 className="text-teal-600 hover:underline font-cairo"
                               >
                                 📍 {cd.clinic?.listing?.name}
@@ -194,7 +197,7 @@ export default function SearchPage() {
                   </h2>
                   <div className="space-y-3">
                     {listings.map((listing) => (
-                      <Link key={listing.id} to={`/listing/${listing.id}`} className="card p-4 flex items-center gap-4 hover:border-teal-300 group">
+                      <Link key={listing.id} to={listingPath(listing)} className="card p-4 flex items-center gap-4 hover:border-teal-300 group">
                         <div className="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center text-2xl shrink-0 group-hover:bg-teal-100 transition-colors">
                           {listing.logoUrl
                             ? <img src={listing.logoUrl} className="w-10 h-10 object-contain rounded-lg" alt="" />

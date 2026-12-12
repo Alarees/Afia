@@ -14,7 +14,7 @@ export default {
       },
       fontFamily: {
         cairo:   ['Cairo', 'sans-serif'],
-        ibm:     ['IBM Plex Arabic', 'sans-serif'],
+        ibm:     ['IBM Plex Sans Arabic', 'sans-serif'],
       },
       borderRadius: { '2xl': '1rem', '3xl': '1.5rem' },
     },
