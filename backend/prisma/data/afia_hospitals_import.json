@@ -1,0 +1,4720 @@
+{
+  "model": "Listing",
+  "query": "مستشفى",
+  "location": "Khartoum, Sudan",
+  "collected_at": "2026-12-17",
+  "status_default": "PENDING",
+  "count": 146,
+  "summary": {
+    "pages_loaded": [
+      0,
+      20,
+      40,
+      60,
+      80,
+      100,
+      120,
+      140,
+      160,
+      180
+    ],
+    "raw_results": 177,
+    "unique_all": 156,
+    "imported_hospitals": 146,
+    "moved_to_review": 10,
+    "with_phone": 65
+  },
+  "items": [
+    {
+      "data": {
+        "name": "مستشفى فضيل",
+        "phone": "0183766661",
+        "category": "HOSPITAL",
+        "address": "HGXJ+JXC، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.59907,
+        "lng": 32.532395,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9511231084263101797",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "HGXJ+JXC، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.7,
+        "reviews": 100,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي مودة الطبي",
+        "phone": "0183771006",
+        "category": "HOSPITAL",
+        "address": "JG2J+9Q9، شارع 21 أكتوبر، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600901,
+        "lng": 32.531973,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12676990599400872013",
+        "start_page": 0,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "JG2J+9Q9، شارع 21 أكتوبر، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.7,
+        "reviews": 26,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى ابن سينا التخصصي",
+        "phone": "0925667967",
+        "category": "HOSPITAL",
+        "address": "HGGV+R87، شارع محمد نجيب، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.577043,
+        "lng": 32.543284,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15938280735108922691",
+        "start_page": 0,
+        "source_type": "مستشفى متخصص",
+        "address_raw": "HGGV+R87، شارع محمد نجيب، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.1,
+        "reviews": 74,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "المستشفى العالمي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "Armed Forces Bridge, الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.61876,
+        "lng": 32.555622,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15894726538354599064",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "Armed Forces Bridge, الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 4.3,
+        "reviews": 38,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الفيصل التخصصي بالخرطوم",
+        "phone": "0155771000",
+        "category": "HOSPITAL",
+        "address": "HGXH+CWQ، شارع الاسبتالية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.598584,
+        "lng": 32.529865,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4969178323455312958",
+        "start_page": 0,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "HGXH+CWQ، شارع الاسبتالية، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.4,
+        "reviews": 43,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى يستبشرون",
+        "phone": "0183237804",
+        "category": "HOSPITAL",
+        "address": "HHG5+68V, Mecca Street, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.575602,
+        "lng": 32.558304,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7885344864416167521",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "HHG5+68V, Mecca Street, الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.4,
+        "reviews": 61,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى إبراهيم مالك التعليمي",
+        "phone": "0183428245",
+        "category": "HOSPITAL",
+        "address": "GHQ2+RVQ، شرق الخرطوم، شارع أفريقيا، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.53959,
+        "lng": 32.552238,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11062983375330759834",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "GHQ2+RVQ، شرق الخرطوم، شارع أفريقيا، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.5,
+        "reviews": 75,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الأنف والأذن والحنجرة الخرطوم",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXH+7Q6، El Qasr Ave، شارع القصر،، الخرطوم،، السودان",
+        "schedule": null,
+        "lat": 15.598164,
+        "lng": 32.529397,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2524811050583493598",
+        "start_page": 0,
+        "source_type": "المستشفى الحكومي",
+        "address_raw": "HGXH+7Q6، El Qasr Ave، شارع القصر،، الخرطوم،، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 4.1,
+        "reviews": 29,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "المُستشفى الكويتي التخصصي",
+        "phone": "0123590901",
+        "category": "HOSPITAL",
+        "address": "GGXX+MCF، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.5492,
+        "lng": 32.548561,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8310240694815469594",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "GGXX+MCF، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.9,
+        "reviews": 47,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الساحة التخصصي",
+        "phone": "0900038977",
+        "category": "HOSPITAL",
+        "address": "HH85+G73، السودان",
+        "schedule": null,
+        "lat": 15.56627,
+        "lng": 32.558187,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13563116810109788364",
+        "start_page": 0,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "HH85+G73، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.7,
+        "reviews": 62,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى السلاح الطبي",
+        "phone": "0120513192",
+        "category": "HOSPITAL",
+        "address": "JF7M+7JV، أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.613228,
+        "lng": 32.484047,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11254348373309051865",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "JF7M+7JV، أم درمان، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.4,
+        "reviews": 108,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى اللواء عمر ساوي الطبي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JH65+WMP، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.612333,
+        "lng": 32.559218,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7110821501676046170",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "JH65+WMP، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 4.3,
+        "reviews": 17,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى دريم التخصصي",
+        "phone": "0155660612",
+        "category": "HOSPITAL",
+        "address": "HHWF+J3C، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.59655,
+        "lng": 32.572646,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4732056176633535394",
+        "start_page": 0,
+        "source_type": "مستشفى الولادة",
+        "address_raw": "HHWF+J3C، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.4,
+        "reviews": 68,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى فيوتشر التخصصي",
+        "phone": "0996870978",
+        "category": "HOSPITAL",
+        "address": "HH98+34C، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.567696,
+        "lng": 32.565276,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6644068200384302148",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "HH98+34C، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.8,
+        "reviews": 43,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الرباط الجامعي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JH65+MFG، شارع النيل، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.611696,
+        "lng": 32.558706,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9918798838539296755",
+        "start_page": 0,
+        "source_type": "مستشفى جامعي",
+        "address_raw": "JH65+MFG، شارع النيل، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 4,
+        "reviews": 41,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الذرة",
+        "phone": "0155889530",
+        "category": "HOSPITAL",
+        "address": "HGXH+2RF، السودان",
+        "schedule": null,
+        "lat": 15.597566,
+        "lng": 32.529551,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17752943665547966958",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "HGXH+2RF، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.1,
+        "reviews": 10,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الخرطوم للأمراض الجلدية",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXM+JXC، السودان",
+        "schedule": null,
+        "lat": 15.599061,
+        "lng": 32.534901,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5910780991152392584",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "HGXM+JXC، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 3.9,
+        "reviews": 18,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى حراء",
+        "phone": "0912809292",
+        "category": "HOSPITAL",
+        "address": "HGMW+JC2, 5th St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.584011,
+        "lng": 32.546029,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15279048418882641052",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "HGMW+JC2, 5th St, الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.3,
+        "reviews": 12,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مركز أنطاليا الطبي",
+        "phone": "0183776999",
+        "category": "HOSPITAL",
+        "address": "HGXJ+J37, Babiker Badri St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599045,
+        "lng": 32.530161,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4667497335226109849",
+        "start_page": 0,
+        "source_type": "مستشفى",
+        "address_raw": "HGXJ+J37, Babiker Badri St, الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 6:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "18:00",
+          "raw": "مفتوح · يغلق عند الساعة 6:00 م"
+        },
+        "phone_valid": true,
+        "rating": 3.5,
+        "reviews": 16,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "المستشفى الدولي",
+        "phone": "0185338087",
+        "category": "HOSPITAL",
+        "address": "JGRG+GGP، شارع الزعيم الازهرى، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.641334,
+        "lng": 32.526344,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5352038461744274171",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "JGRG+GGP، شارع الزعيم الازهرى، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4,
+        "reviews": 43,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "المركز الاستشاري (عشميق)",
+        "phone": "0900278850",
+        "category": "HOSPITAL",
+        "address": "JG3M+5X7، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.602918,
+        "lng": 32.53492,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4167048719222055823",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "JG3M+5X7، الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "22:00",
+          "raw": "مفتوح · يغلق عند الساعة 10:00 م"
+        },
+        "phone_valid": true,
+        "rating": 4.7,
+        "reviews": 19,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مُستشفى علياء التخصصي١",
+        "phone": "0187552640",
+        "category": "HOSPITAL",
+        "address": "JF8M+VR7، أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.617172,
+        "lng": 32.484543,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15707663178073782762",
+        "start_page": 20,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "JF8M+VR7، أم درمان، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.2,
+        "reviews": 45,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "المستشفى الأكاديمي الخيري",
+        "phone": "0120762331",
+        "category": "HOSPITAL",
+        "address": "HG2R+WX2، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.552273,
+        "lng": 32.542381,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16473321678233607326",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "HG2R+WX2، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.5,
+        "reviews": 37,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى ساهرون",
+        "phone": "0183265315",
+        "category": "HOSPITAL",
+        "address": "JH65+FVF، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.611187,
+        "lng": 32.559669,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14183163647217819040",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "JH65+FVF، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.8,
+        "reviews": 19,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى براءة للأطفال",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JG2J+92P, 21 October St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600952,
+        "lng": 32.530089,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8167275854068723370",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "JG2J+92P, 21 October St, الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 3.4,
+        "reviews": 17,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الكلينك",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JG6W+G43، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.611256,
+        "lng": 32.54529,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7141321994201807556",
+        "start_page": 20,
+        "source_type": "مستشفى جامعي",
+        "address_raw": "JG6W+G43، الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "00:00",
+          "raw": "مفتوح · يغلق عند الساعة 12:00 ص"
+        },
+        "phone_valid": null,
+        "rating": 4.5,
+        "reviews": 10,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى هواشا الصيني",
+        "phone": "0912145698",
+        "category": "HOSPITAL",
+        "address": "HH82+VGJ, 53rd St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.567221,
+        "lng": 32.551256,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16634945044479503903",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "HH82+VGJ, 53rd St, الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.8,
+        "reviews": 19,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى إفريقيا التخصصي - العيادات الخارجية",
+        "phone": "0183577905",
+        "category": "HOSPITAL",
+        "address": "HGPW+4JG, 1st St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.58532,
+        "lng": 32.546568,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4873809410785074972",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "HGPW+4JG, 1st St, الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.8,
+        "reviews": 20,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الدايات امدرمان",
+        "phone": "0120143411",
+        "category": "HOSPITAL",
+        "address": "مستشفى أم درمان للولادة، أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.635929,
+        "lng": 32.49002,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "809629293353985519",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "مستشفى أم درمان للولادة، أم درمان، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.8,
+        "reviews": 36,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الشرطة الإتحادي المركزي . بري المحس",
+        "phone": "0183271696",
+        "category": "HOSPITAL",
+        "address": "JH65+FVH، السودان",
+        "schedule": null,
+        "lat": 15.611195,
+        "lng": 32.559739,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17782053556075109021",
+        "start_page": 20,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "JH65+FVH، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.1,
+        "reviews": 25,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى أحمد قاسم - مركز جراحة القلب و زراعة الكلى",
+        "phone": "0907544668",
+        "category": "HOSPITAL",
+        "address": "JGQJ+4X9، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.637794,
+        "lng": 32.5325,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9199242070543649345",
+        "start_page": 20,
+        "source_type": "مستشفى متخصص",
+        "address_raw": "JGQJ+4X9، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.3,
+        "reviews": 68,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الدوحة التخصصي للأذن والأنف والحنجرة",
+        "phone": "0900822233",
+        "category": "HOSPITAL",
+        "address": "HG2X+674، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.550514,
+        "lng": 32.548201,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17003994483555761334",
+        "start_page": 20,
+        "source_type": "مستشفى متخصص",
+        "address_raw": "HG2X+674، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.3,
+        "reviews": 50,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى إبن خلدون",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGVP+PG7, 35th Ave E, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.594287,
+        "lng": 32.536296,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17453294526525503270",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "HGVP+PG7, 35th Ave E, الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 4.5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الأمل التخصصي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HHXC+4J9، السودان",
+        "schedule": null,
+        "lat": 15.597783,
+        "lng": 32.571615,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4831112544206322304",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "HHXC+4J9، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 3.4,
+        "reviews": 10,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى حاج الصافي التعليمي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "MG2J+FJ7، شارع المعونة، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.651174,
+        "lng": 32.531543,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11174944491084939727",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "MG2J+FJ7، شارع المعونة، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 3.9,
+        "reviews": 39,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مركز النيل للخصوبة",
+        "phone": "0183566270",
+        "category": "HOSPITAL",
+        "address": "HGVQ+X3F, 31st Ave E, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.594932,
+        "lng": 32.537669,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13078585591689678024",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "HGVQ+X3F, 31st Ave E, الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 5:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "17:00",
+          "raw": "مفتوح · يغلق عند الساعة 5:00 م"
+        },
+        "phone_valid": true,
+        "rating": 3.8,
+        "reviews": 11,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى طه بعشر",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JGGG+CXC، السودان",
+        "schedule": null,
+        "lat": 15.626066,
+        "lng": 32.527388,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17547503681555522335",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "JGGG+CXC، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 4.1,
+        "reviews": 18,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "Bahri Hospital",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JGFH+R7X، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.624617,
+        "lng": 32.528241,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11148430943466537831",
+        "start_page": 20,
+        "source_type": "مستشفى",
+        "address_raw": "JGFH+R7X، الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 3.4,
+        "reviews": 45,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الواحة",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JG3J+3R5، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.602635,
+        "lng": 32.532096,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12169904241359432852",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "JG3J+3R5، الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "22:00",
+          "raw": "مفتوح · يغلق عند الساعة 10:00 م"
+        },
+        "phone_valid": null,
+        "rating": 4,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الخرطوم القسم الجنوبي الخاص",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGWJ+XGF، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.597428,
+        "lng": 32.531311,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2546563237929151269",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "HGWJ+XGF، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 2,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مجمع مكة لطب العيون ابوادم",
+        "phone": "0183320078",
+        "category": "HOSPITAL",
+        "address": "HHG8+RJ3، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.577001,
+        "lng": 32.566552,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6024771742382715346",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "HHG8+RJ3، الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 3:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "15:00",
+          "raw": "مفتوح · يغلق عند الساعة 3:00 م"
+        },
+        "phone_valid": true,
+        "rating": 4.1,
+        "reviews": 109,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى علياء التخصصي 2",
+        "phone": "0187552071",
+        "category": "HOSPITAL",
+        "address": "JF7M+9XQ، أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.613471,
+        "lng": 32.484975,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1992373036472919910",
+        "start_page": 40,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "JF7M+9XQ، أم درمان، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.6,
+        "reviews": 14,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "الخدمات الطبية والصحية جامعة الخرطوم",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.611025,
+        "lng": 32.545308,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6537849874560958114",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 3,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى السكري",
+        "phone": "0155208768",
+        "category": "HOSPITAL",
+        "address": "JGPF+MVW، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.636749,
+        "lng": 32.524695,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8650175428566674398",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "JGPF+MVW، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 5:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "17:00",
+          "raw": "مفتوح · يغلق عند الساعة 5:00 م"
+        },
+        "phone_valid": true,
+        "rating": 4.2,
+        "reviews": 10,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي كوين",
+        "phone": "0183286013",
+        "category": "HOSPITAL",
+        "address": "HHXG+43R، Unnamed Road، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.597851,
+        "lng": 32.575137,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18164785058050695424",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "HHXG+43R، Unnamed Road، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4,
+        "reviews": 10,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي النيل الأبيض",
+        "phone": "0155660278",
+        "category": "HOSPITAL",
+        "address": "JGPF+MMX، شارع مواصلات الشهداء امدرمان قدام من جامعه الزعيم الازهري بحري، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.636749,
+        "lng": 32.524245,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14919520110524669743",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "JGPF+MMX، شارع مواصلات الشهداء امدرمان قدام من جامعه الزعيم الازهري بحري، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 2.7,
+        "reviews": 10,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى هيلث كير",
+        "phone": "0100200078",
+        "category": "HOSPITAL",
+        "address": "HG6P+XGM، شارع 61، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.562452,
+        "lng": 32.536301,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15569848569859976796",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "HG6P+XGM، شارع 61، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.2,
+        "reviews": 6,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مجمع عيادات مستشفى الاطباء",
+        "phone": "0115468172",
+        "category": "HOSPITAL",
+        "address": "HGPX+52M، العمارات، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.585466,
+        "lng": 32.547549,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14139433983422912503",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "HGPX+52M، العمارات، الخرطوم،، الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 9:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "21:00",
+          "raw": "مفتوح · يغلق عند الساعة 9:00 م"
+        },
+        "phone_valid": true,
+        "rating": 3.3,
+        "reviews": 3,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى السويدي الخيري للأطفال",
+        "phone": "0183248606",
+        "category": "HOSPITAL",
+        "address": "HH9G+355، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.567648,
+        "lng": 32.575489,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3201055138128547738",
+        "start_page": 40,
+        "source_type": "مستشفى أطفال",
+        "address_raw": "HH9G+355، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.5,
+        "reviews": 23,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الرجاء التخصصي",
+        "phone": "0185237663",
+        "category": "HOSPITAL",
+        "address": "JGPF+XW4، Unnamed Road، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.637397,
+        "lng": 32.524842,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16652710477648386414",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "JGPF+XW4، Unnamed Road، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 3.5,
+        "reviews": 8,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى مهيرة التخصصي",
+        "phone": "0112111114",
+        "category": "HOSPITAL",
+        "address": "HHM9+2PR، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.582616,
+        "lng": 32.56928,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12923820981556843531",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "HHM9+2PR، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "Alzarga Specialist Eye Hospital",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGGX+QXR، السودان",
+        "schedule": null,
+        "lat": 15.576992,
+        "lng": 32.549906,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6659882444677301198",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "HGGX+QXR، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "22:00",
+          "raw": "مفتوح · يغلق عند الساعة 10:00 م"
+        },
+        "phone_valid": null,
+        "rating": 3.9,
+        "reviews": 58,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الرجاء للنساء و التوليد",
+        "phone": "0185237663",
+        "category": "HOSPITAL",
+        "address": "JGPF+XVM، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.637462,
+        "lng": 32.524666,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9362566375601277417",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "JGPF+XVM، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.7,
+        "reviews": 3,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى جامعة الخرطوم",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JG6V+PMW، شارع الإمام المهدي شرق، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.611874,
+        "lng": 32.544208,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12185826223549754932",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "JG6V+PMW، شارع الإمام المهدي شرق، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مـعمـل انوار الكـردفــانــي (مجمع الاستشارات المعملية)",
+        "phone": "0153989674",
+        "category": "HOSPITAL",
+        "address": "HGXM+Q75، شرق مستشفي فضيل مقابل مركز الخرطوم، للتشخيص المتطور، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599388,
+        "lng": 32.533227,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8456333205585275052",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "HGXM+Q75، شرق مستشفي فضيل مقابل مركز الخرطوم، للتشخيص المتطور، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 4.8,
+        "reviews": 8,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الطبيب المركزي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HG7X+XVC، السودان",
+        "schedule": null,
+        "lat": 15.56495,
+        "lng": 32.549628,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8191043268851073429",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "HG7X+XVC، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4,
+        "reviews": 6,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مجمع الهدي الطبي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXM+G2W، شارع الاسبتالية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.598854,
+        "lng": 32.532586,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2764869024008522946",
+        "start_page": 40,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "HGXM+G2W، شارع الاسبتالية، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مركز الخرطوم التخصصي للأورام",
+        "phone": "0155885000",
+        "category": "HOSPITAL",
+        "address": "JG3M+9WQ, 17th Street, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.603456,
+        "lng": 32.534846,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15862690929193478621",
+        "start_page": 40,
+        "source_type": "مستشفى",
+        "address_raw": "JG3M+9WQ, 17th Street, الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 7:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "19:00",
+          "raw": "مفتوح · يغلق عند الساعة 7:00 م"
+        },
+        "phone_valid": true,
+        "rating": 2.9,
+        "reviews": 8,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى 7979 المجاني لعلاج سرطان الأطفال",
+        "phone": "0127007979",
+        "category": "HOSPITAL",
+        "address": "HGXM+QQG، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599449,
+        "lng": 32.534465,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7210803068420323583",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "HGXM+QQG، الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 8:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "20:00",
+          "raw": "مفتوح · يغلق عند الساعة 8:00 م"
+        },
+        "phone_valid": true,
+        "rating": 2.3,
+        "reviews": 3,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى القيادة العامة",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JG2Q+F8C, Sayed Abdul Rahman Ave, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.6012,
+        "lng": 32.538254,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4108520580861662404",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "JG2Q+F8C, Sayed Abdul Rahman Ave, الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 3.5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى أهل الحضرة الخاص",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JG2J+92P, 21 October St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600952,
+        "lng": 32.530089,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10517207293260541226",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "JG2J+92P, 21 October St, الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مركز اسباين كير لتقويم العمود الفقري",
+        "phone": "0183560044",
+        "category": "HOSPITAL",
+        "address": "HGRP+VM7, 39th Ave E, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.592164,
+        "lng": 32.536686,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14449840693596127434",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "HGRP+VM7, 39th Ave E, الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:30 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "22:30",
+          "raw": "مفتوح · يغلق عند الساعة 10:30 م"
+        },
+        "phone_valid": true,
+        "rating": 3.8,
+        "reviews": 9,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى القمة العمارات شارع 53",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HG8X+MWH، العمارات، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.566688,
+        "lng": 32.549852,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1868498742722044696",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "HG8X+MWH، العمارات، الخرطوم،، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4.6,
+        "reviews": 5,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "المستشفى العسكري بحري",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "المستشفى العسكرى بحري، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.623949,
+        "lng": 32.551071,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1256534779610327566",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "المستشفى العسكرى بحري، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 3.7,
+        "reviews": 3,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الشريف التخصصي",
+        "phone": "0183781415",
+        "category": "HOSPITAL",
+        "address": "HGXM+QJ5، السودان",
+        "schedule": null,
+        "lat": 15.59938,
+        "lng": 32.534096,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11996156360727476163",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "HGXM+QJ5، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الفيصل للعيون",
+        "phone": "0912501775",
+        "category": "HOSPITAL",
+        "address": "HHG7+PC5, Mecca Street, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.57679,
+        "lng": 32.563736,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3531293925877650008",
+        "start_page": 60,
+        "source_type": "مركز عناية بالعيون",
+        "address_raw": "HHG7+PC5, Mecca Street, الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "22:00",
+          "raw": "مفتوح · يغلق عند الساعة 10:00 م"
+        },
+        "phone_valid": true,
+        "rating": 3.8,
+        "reviews": 27,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الأمل",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "الخرطوم 2، الخرطوم،، السودان",
+        "schedule": null,
+        "lat": 15.592726,
+        "lng": 32.54122,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13237806029654900784",
+        "start_page": 60,
+        "source_type": "المستشفى العسكري",
+        "address_raw": "الخرطوم 2، الخرطوم،، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 3,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى العيون",
+        "phone": "0912370421",
+        "category": "HOSPITAL",
+        "address": "JG6W+F66، السودان",
+        "schedule": null,
+        "lat": 15.611175,
+        "lng": 32.545514,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16261454579717871019",
+        "start_page": 60,
+        "source_type": "المستشفى الحكومي",
+        "address_raw": "JG6W+F66، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "Alban Jadeed Hospital",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGWP+X6G، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.597431,
+        "lng": 32.535587,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17752979281011957276",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "HGWP+X6G، الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الشريف للأمراض النفسيةوعلاج الادمان",
+        "phone": "0912294340",
+        "category": "HOSPITAL",
+        "address": "JH4H+JJ7، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.606539,
+        "lng": 32.579046,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4078766152052654090",
+        "start_page": 60,
+        "source_type": "مستشفى نفسية وعقلية",
+        "address_raw": "JH4H+JJ7، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.2,
+        "reviews": 5,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى مكة لطب العيون-الرياض",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HHG8+VMM, Mecca Street, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.577218,
+        "lng": 32.566686,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13764239777670514448",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "HHG8+VMM, Mecca Street, الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4.3,
+        "reviews": 31,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى برج الضمان الطبى",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "برج الأطباء, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601238,
+        "lng": 32.538049,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1739719435766898309",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "برج الأطباء, الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي المناقل",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGQM+8W7، شارع الجزيرة، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.588298,
+        "lng": 32.534806,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1256430687873810255",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "HGQM+8W7، شارع الجزيرة، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 3,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى سيما الخيري لطب العيون",
+        "phone": "0123874359",
+        "category": "HOSPITAL",
+        "address": "JGFP+2QM، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.622598,
+        "lng": 32.536911,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13661911080557764310",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "JGFP+2QM، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "22:00",
+          "raw": "مفتوح · يغلق عند الساعة 10:00 م"
+        },
+        "phone_valid": true,
+        "rating": 4.4,
+        "reviews": 7,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي دار الشفاء",
+        "phone": "0990992029",
+        "category": "HOSPITAL",
+        "address": "JG2H+PV6، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601779,
+        "lng": 32.529647,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17725351245846533878",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "JG2H+PV6، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مجمع العمليات الجاحية",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXP+583، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.597851,
+        "lng": 32.536151,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16711837457849042373",
+        "start_page": 60,
+        "source_type": "مستشفى",
+        "address_raw": "HGXP+583، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "المكن،دوين،مستشفي،الزيتون",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JG2J+WP8، شارع الشيخ مصطفى الأمين، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.602286,
+        "lng": 32.531841,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6644981078921317774",
+        "start_page": 60,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "JG2J+WP8، شارع الشيخ مصطفى الأمين، الخرطوم،، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مُستشفى رويال كير العالمية",
+        "phone": "0156550154",
+        "category": "HOSPITAL",
+        "address": "Mohamed Salah, El Din Street, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599514,
+        "lng": 32.571023,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2952446346967198188",
+        "start_page": 60,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "Mohamed Salah, El Din Street, الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 4,
+        "reviews": 202,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى المقرن الجامعي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JG38+JMR، شارع الجمهورية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.604105,
+        "lng": 32.516641,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6505453677641450985",
+        "start_page": 80,
+        "source_type": "مستشفى جامعي",
+        "address_raw": "JG38+JMR، شارع الجمهورية، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الساحة معمل الأحياء الجزيئية",
+        "phone": "0119000436",
+        "category": "HOSPITAL",
+        "address": "HHCF+QF3، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.571847,
+        "lng": 32.573685,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4813115019453905320",
+        "start_page": 80,
+        "source_type": "مختبر",
+        "address_raw": "HHCF+QF3، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.1,
+        "reviews": 34,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مُستشفى الزيتونة التخصصي",
+        "phone": "0183745000",
+        "category": "HOSPITAL",
+        "address": "JG2M+568, Sayed Abdul Rahman Ave, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600408,
+        "lng": 32.533075,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17596770180530246693",
+        "start_page": 80,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "JG2M+568, Sayed Abdul Rahman Ave, الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 3.9,
+        "reviews": 64,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى إمبريال",
+        "phone": "0183766773",
+        "category": "HOSPITAL",
+        "address": "JG3P+4GP، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.602829,
+        "lng": 32.536315,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11441919374018065934",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "JG3P+4GP، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 3.6,
+        "reviews": 50,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى البشير المركزي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JF9J+27H، أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.617553,
+        "lng": 32.480735,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18360172427759845223",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "JF9J+27H، أم درمان، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "00:00",
+          "raw": "مفتوح · يغلق عند الساعة 12:00 ص"
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى عبد العال الإدريسي للأمراض النفسية والعقلية",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "مصحة كوبر، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.630639,
+        "lng": 32.559806,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10899655995282651771",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "مصحة كوبر، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 3.8,
+        "reviews": 4,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الخرطوم التعليمي للعيون",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "Khartoum Eye Hospital, شارع الجامعة، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.612237,
+        "lng": 32.545317,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5629265127590118142",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "Khartoum Eye Hospital, شارع الجامعة، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4.8,
+        "reviews": 4,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "M. Gafar Abnof Hospital",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXM+M9P، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599216,
+        "lng": 32.533441,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18147545018705776961",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "HGXM+M9P، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستوصف البسلم",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXM+R78، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599548,
+        "lng": 32.53319,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4040504564838709088",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "HGXM+R78، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 2.5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى حاج المرضي التعليمي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HG2R+RMG، Unnamed Road,، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.552063,
+        "lng": 32.541693,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9189081534316712663",
+        "start_page": 80,
+        "source_type": null,
+        "address_raw": "HG2R+RMG، Unnamed Road,، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 4.5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الاسنان الاكاديمي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HG3R+3P4، الإمتداد، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.55264,
+        "lng": 32.54183,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8889695656248790627",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "HG3R+3P4، الإمتداد، الخرطوم،، الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 2:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "14:00",
+          "raw": "مفتوح · يغلق عند الساعة 2:00 م"
+        },
+        "phone_valid": null,
+        "rating": 3,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى بشاير الجامعي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGWP+X6G، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.597431,
+        "lng": 32.535587,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9344328192866257474",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "HGWP+X6G، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي الخرطوم التعليمي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JG5F+MC6، شارع النيل، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.609162,
+        "lng": 32.523503,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16364723137070442697",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "JG5F+MC6، شارع النيل، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4,
+        "reviews": 67,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "ASTER CMI HOSPITAL _مكتب مستشفى استر الهند",
+        "phone": "0125776144",
+        "category": "HOSPITAL",
+        "address": "الخرطوم 2، الخرطوم،، السودان",
+        "schedule": null,
+        "lat": 15.591193,
+        "lng": 32.536554,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3569804156063035192",
+        "start_page": 80,
+        "source_type": "مكتب سفريات",
+        "address_raw": "الخرطوم 2، الخرطوم،، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 3:00 ص",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "03:00",
+          "raw": "مفتوح · يغلق عند الساعة 3:00 ص"
+        },
+        "phone_valid": true,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي اسكان",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXM+J5X، شارع الاسبتالية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599124,
+        "lng": 32.532981,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13712013538234137732",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "HGXM+J5X، شارع الاسبتالية، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 3.5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى التمييز",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGWP+X6G، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.597431,
+        "lng": 32.535587,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4872340660806169285",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "HGWP+X6G، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى طب المناطق الحارة",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JFRV+4F7، أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.640281,
+        "lng": 32.493677,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13294165680676040878",
+        "start_page": 80,
+        "source_type": "مستشفى",
+        "address_raw": "JFRV+4F7، أم درمان، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4.6,
+        "reviews": 9,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "بنك الدم - مستشفى إبن سينا التخصصي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGHR+3XX، العمارات، الخرطوم،، شارع محمد نجيب، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.577727,
+        "lng": 32.542571,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16145634748800758245",
+        "start_page": 80,
+        "source_type": "بنك الدم",
+        "address_raw": "HGHR+3XX، العمارات، الخرطوم،، شارع محمد نجيب، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى بيست كير Best Care Hospital",
+        "phone": "0111033284",
+        "category": "HOSPITAL",
+        "address": "HG33+QCJ, Al-Shijra Ave, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.554464,
+        "lng": 32.50351,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8539346303560368564",
+        "start_page": 80,
+        "source_type": "مستشفى متخصص",
+        "address_raw": "HG33+QCJ, Al-Shijra Ave, الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 3.5,
+        "reviews": 70,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مكتب مستشفيات كيمس الهندية",
+        "phone": "0100931283",
+        "category": "HOSPITAL",
+        "address": "HGMQ+W9G، شارع احمد خير، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.584818,
+        "lng": 32.538447,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13449384174492653793",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "HGMQ+W9G، شارع احمد خير، الخرطوم، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 5:00 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "17:00",
+          "raw": "مفتوح · يغلق عند الساعة 5:00 م"
+        },
+        "phone_valid": true,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى جعفر ابن عوف التخصصي للأطفال",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXM+RWX، السودان",
+        "schedule": null,
+        "lat": 15.599614,
+        "lng": 32.534867,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10446578723238576700",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "HGXM+RWX، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 3.6,
+        "reviews": 15,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "بحري الكدرو مستشفى الريحانه",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGWP+X6G، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.597431,
+        "lng": 32.535587,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6643160758108534310",
+        "start_page": 100,
+        "source_type": "مبنى سكني",
+        "address_raw": "HGWP+X6G، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي المعلم",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JH62+CWV، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.611105,
+        "lng": 32.552297,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2365056168518992789",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "JH62+CWV، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4.5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الراهبات للولادة",
+        "phone": "0183775159",
+        "category": "HOSPITAL",
+        "address": "JG2C+3J4, 19th St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600134,
+        "lng": 32.521584,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2867803611734238787",
+        "start_page": 100,
+        "source_type": "مستشفى الولادة",
+        "address_raw": "JG2C+3J4, 19th St, الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 4.6,
+        "reviews": 52,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "احمد قاسم مستشفى القلب",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JGPM+P63، الختمية، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.636761,
+        "lng": 32.53304,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "538836726060435633",
+        "start_page": 100,
+        "source_type": "مستشفى أمراض القلب",
+        "address_raw": "JGPM+P63، الختمية، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 3.3,
+        "reviews": 3,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مسجد مستشفى رويال",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HHXC+M57، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599161,
+        "lng": 32.570432,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11579740356383391678",
+        "start_page": 100,
+        "source_type": "مسجد",
+        "address_raw": "HHXC+M57، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": null,
+        "rating": 4.1,
+        "reviews": 9,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "برج الأمل",
+        "phone": "0918125040",
+        "category": "HOSPITAL",
+        "address": "HGXJ+HGG، شارع الاسبتالية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.598942,
+        "lng": 32.53134,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8990476458990418493",
+        "start_page": 100,
+        "source_type": "المستشفى الحكومي",
+        "address_raw": "HGXJ+HGG، شارع الاسبتالية، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 4.2,
+        "reviews": 17,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الشريف التخصصي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": null,
+        "schedule": null,
+        "lat": 15.599333,
+        "lng": 32.534225,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16886207390237503425",
+        "start_page": 100,
+        "source_type": null,
+        "address_raw": null,
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الأمل",
+        "phone": "0185334505",
+        "category": "HOSPITAL",
+        "address": "JHH2+5VJ، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.627962,
+        "lng": 32.55215,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3579776186626098216",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "JHH2+5VJ، الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 4,
+        "reviews": 41,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مستشفى الدوحة التخصصي",
+        "phone": "0183403450",
+        "category": "HOSPITAL",
+        "address": "HG2X+68C، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.550572,
+        "lng": 32.54828,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12439435874495155342",
+        "start_page": 100,
+        "source_type": "صيدلية",
+        "address_raw": "HG2X+68C، الخرطوم، السودان",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": true,
+        "rating": 4.4,
+        "reviews": 10,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى سعد أبو العلا التعليمي",
+        "phone": "0154887355",
+        "category": "HOSPITAL",
+        "address": "HG6V+RJF، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.562051,
+        "lng": 32.544044,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3613699595609158156",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "HG6V+RJF، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 4.1,
+        "reviews": 16,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى حراء",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "MH24+WG3، Unnamed Road, الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.652268,
+        "lng": 32.556281,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7855509561411491092",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "MH24+WG3، Unnamed Road, الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الخرطوم التعليمي لطب الأسنان",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXP+69F، شارع المك نمر، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.598051,
+        "lng": 32.535918,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1371431563277849313",
+        "start_page": 100,
+        "source_type": "مستشفى متخصص",
+        "address_raw": "HGXP+69F، شارع المك نمر، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 3.7,
+        "reviews": 20,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى عبدالعال الإدريسي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JHF2+5HH، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.622939,
+        "lng": 32.551469,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12508816698650984236",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "JHF2+5HH، الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى القمة التخصصي",
+        "phone": "0183579550",
+        "category": "HOSPITAL",
+        "address": "HG8X+CX4، السودان",
+        "schedule": null,
+        "lat": 15.566022,
+        "lng": 32.54996,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7022913728406371386",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "HG8X+CX4، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 4.6,
+        "reviews": 18,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "Saad Abu Ella Hospital",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGRM+X2X، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.592492,
+        "lng": 32.532614,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9357962155458898846",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "HGRM+X2X، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "الطوارئ والإصابات مستشفى بحري التعليمي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "مستشفى بحري التعليمي, السودان",
+        "schedule": null,
+        "lat": 15.625022,
+        "lng": 32.52776,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5938641091355281342",
+        "start_page": 100,
+        "source_type": "قسم في المستشفى",
+        "address_raw": "مستشفى بحري التعليمي, السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 2,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مجمع سبأ الطبي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXM+R32, Abu Sin St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.59951,
+        "lng": 32.532627,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2640086920793037147",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "HGXM+R32, Abu Sin St, الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مركز سلمى لامراض وزراعة الكلى",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "شارع المك نمر، السودان",
+        "schedule": null,
+        "lat": 15.602043,
+        "lng": 32.534975,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12126961150782789719",
+        "start_page": 100,
+        "source_type": "مستشفى",
+        "address_raw": "شارع المك نمر، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي الملكة",
+        "phone": "0183286013",
+        "category": "HOSPITAL",
+        "address": "HHP7+CQ9",
+        "schedule": null,
+        "lat": 15.5860402,
+        "lng": 32.564476,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2280184317188483160",
+        "start_page": 120,
+        "source_type": "مستشفى",
+        "address_raw": "HHP7+CQ9",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "دهوك",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "مستشفى الشريف التخصصي، Hospital St",
+        "schedule": null,
+        "lat": 15.5993353,
+        "lng": 32.534237,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2236562517482671581",
+        "start_page": 120,
+        "source_type": "مستشفى",
+        "address_raw": "مستشفى الشريف التخصصي، Hospital St",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي الحياه",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HHJ9+C8Q، شارع المشتل",
+        "schedule": null,
+        "lat": 15.5810873,
+        "lng": 32.5683595,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9081110537510638649",
+        "start_page": 120,
+        "source_type": "مستشفى",
+        "address_raw": "HHJ9+C8Q، شارع المشتل",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مكتب مستشفى ميوت الهند MIOT INTERNATIONAL HOSPITAL OFFICE",
+        "phone": "0906888776",
+        "category": "HOSPITAL",
+        "address": "HGCW+6F4، شارع مدثر الحجاز",
+        "schedule": null,
+        "lat": 15.5705098,
+        "lng": 32.5462147,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13173360886344655614",
+        "start_page": 120,
+        "source_type": "عيادة فحص المسافرين",
+        "address_raw": "HGCW+6F4، شارع مدثر الحجاز",
+        "hours_raw": "مفتوح",
+        "hours": {
+          "type": "unparsed",
+          "raw": "مفتوح"
+        },
+        "phone_valid": true,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "كافتيريا مستشفى إبن سينا التخصصي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGHR+3WW، العمارات، الخرطوم،",
+        "schedule": null,
+        "lat": 15.5777415,
+        "lng": 32.5423288,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1720209308151153789",
+        "start_page": 120,
+        "source_type": "كافتيريا",
+        "address_raw": "HGHR+3WW، العمارات، الخرطوم،",
+        "hours_raw": "مفتوح",
+        "hours": {
+          "type": "unparsed",
+          "raw": "مفتوح"
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي الثناء التخصصي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "GGXX+Q2R، Unnamed Road",
+        "schedule": null,
+        "lat": 15.5494957,
+        "lng": 32.5475025,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12516002486372034233",
+        "start_page": 120,
+        "source_type": "مستشفى",
+        "address_raw": "GGXX+Q2R، Unnamed Road",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4,
+        "reviews": 2,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "معامل مستشفى إبن سينا التخصصي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGGV+X8M، العمارات، الخرطوم،",
+        "schedule": null,
+        "lat": 15.5774732,
+        "lng": 32.5432854,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10239061998051482878",
+        "start_page": 120,
+        "source_type": "مختبر",
+        "address_raw": "HGGV+X8M، العمارات، الخرطوم،",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "ميز أطباء مستشفى الخرطوم",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGWM+M5Q جنوب مستشفى",
+        "schedule": null,
+        "lat": 15.5967226,
+        "lng": 32.5329936,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5857004883652313447",
+        "start_page": 120,
+        "source_type": "مجمع سكني",
+        "address_raw": "HGWM+M5Q جنوب مستشفى",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مسجد المستشفى",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGXP+J6V",
+        "schedule": null,
+        "lat": 15.59912,
+        "lng": 32.5355598,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5751260504678657274",
+        "start_page": 120,
+        "source_type": "مسجد",
+        "address_raw": "HGXP+J6V",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "Alamal Hospital",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.620436399999999,
+        "lng": 32.5558383,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11551602161994247154",
+        "start_page": 120,
+        "source_type": "مستشفى",
+        "address_raw": "الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مستشفى فيوتشر",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HH98+348",
+        "schedule": null,
+        "lat": 15.5676698,
+        "lng": 32.565341499999995,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13626750480397385497",
+        "start_page": 120,
+        "source_type": "صيدلية",
+        "address_raw": "HH98+348",
+        "hours_raw": "مفتوح",
+        "hours": {
+          "type": "unparsed",
+          "raw": "مفتوح"
+        },
+        "phone_valid": null,
+        "rating": 3.8,
+        "reviews": 6,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى سارة وغنيمة - جامعة السودان العالمية",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "GGXQ+RVF",
+        "schedule": null,
+        "lat": 15.5495719,
+        "lng": 32.5396606,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18268019385970266212",
+        "start_page": 120,
+        "source_type": "مستشفى",
+        "address_raw": "GGXQ+RVF",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى النساء و التوليد السلاح الطبي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.616837499999999,
+        "lng": 32.4837031,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3084950631983738632",
+        "start_page": 120,
+        "source_type": "مستشفى",
+        "address_raw": "أم درمان، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى سعد أبوالعلا الجامعي لأمراض النساء والتوليد",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": null,
+        "schedule": null,
+        "lat": 15.562376,
+        "lng": 32.543461,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13016098884764044162",
+        "start_page": 140,
+        "source_type": null,
+        "address_raw": null,
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": 6,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي الرباط الجامعي - للاسنان",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JH65+WFG، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.612312,
+        "lng": 32.558703,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8381083904201502212",
+        "start_page": 140,
+        "source_type": "مستشفى",
+        "address_raw": "JH65+WFG، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مركز الارشاد النفسي مستشفي بحري",
+        "phone": "0123202693",
+        "category": "HOSPITAL",
+        "address": "JGGH+MM، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.626682,
+        "lng": 32.529251,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1678070988162126000",
+        "start_page": 140,
+        "source_type": "مستشفى",
+        "address_raw": "JGGH+MM، الخرطوم بحري، السودان",
+        "hours_raw": "مفتوح · يغلق عند الساعة 3:30 م",
+        "hours": {
+          "type": "closes_at",
+          "closes_at": "15:30",
+          "raw": "مفتوح · يغلق عند الساعة 3:30 م"
+        },
+        "phone_valid": true,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي اسباب التخصصي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JHPC+73C، السودان",
+        "schedule": null,
+        "lat": 15.635693,
+        "lng": 32.570145,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15333331709430134713",
+        "start_page": 140,
+        "source_type": "مستشفى",
+        "address_raw": "JHPC+73C، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "المستشفى العسكرى بحري",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": null,
+        "schedule": null,
+        "lat": 15.624089,
+        "lng": 32.55115,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2429079231069858021",
+        "start_page": 140,
+        "source_type": null,
+        "address_raw": null,
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي عالية",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JF7M+7JV مستشفي السلاح الطبي، أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.613228,
+        "lng": 32.484047,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13958139564082442082",
+        "start_page": 140,
+        "source_type": "مستشفى",
+        "address_raw": "JF7M+7JV مستشفي السلاح الطبي، أم درمان، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الشرطة التعليمي للأسنان",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JH65+WFG، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.612398,
+        "lng": 32.558719,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18406947104325789184",
+        "start_page": 140,
+        "source_type": "عِيادة أسنان",
+        "address_raw": "JH65+WFG، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الرجاء",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JGRQ+H72، شارع الزعيم الازهرى، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.641394,
+        "lng": 32.53814,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11152926078094308164",
+        "start_page": 140,
+        "source_type": "مستشفى",
+        "address_raw": "JGRQ+H72، شارع الزعيم الازهرى، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفى الشيماء للنساء و الولادة",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGHX+2P6 العمارات ش ٢٣, 23th Street، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.577773,
+        "lng": 32.546273,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6514012491204822496",
+        "start_page": 140,
+        "source_type": "طبيب أمراض نسائية و توليد",
+        "address_raw": "HGHX+2P6 العمارات ش ٢٣, 23th Street، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": null,
+        "reviews": null,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي الأسنان العسكري التعليمي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JF7M+Q26، Unnamed Road, أم درمان،، أم درمان،، أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.614423,
+        "lng": 32.482513,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9292082556777041416",
+        "start_page": 140,
+        "source_type": "مستشفى",
+        "address_raw": "JF7M+Q26، Unnamed Road, أم درمان،، أم درمان،، أم درمان، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مستشفى الأمل",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JHH2+2P5، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.627517,
+        "lng": 32.551856,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4686929830127895936",
+        "start_page": 160,
+        "source_type": "صيدلية",
+        "address_raw": "JHH2+2P5، الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 3.7,
+        "reviews": 12,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "المستشفى التخصصي",
+        "phone": "96262001111",
+        "category": "HOSPITAL",
+        "address": "ش. حنين بن إسحاق، عمّان، الأردن",
+        "schedule": null,
+        "lat": 31.978753,
+        "lng": 35.9004,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18169018401702121156",
+        "start_page": 160,
+        "source_type": "مستشفى خاصة",
+        "address_raw": "ش. حنين بن إسحاق، عمّان، الأردن",
+        "hours_raw": "مفتوح على مدار الساعة",
+        "hours": {
+          "type": "24h",
+          "raw": "مفتوح على مدار الساعة"
+        },
+        "phone_valid": false,
+        "rating": 3.9,
+        "reviews": 2264,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "مستشفي توتال كير بحري المغتربين",
+        "phone": "0912328296",
+        "category": "HOSPITAL",
+        "address": "JGWR+96H، Unnamed Road, الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.645929,
+        "lng": 32.540617,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18426503242326288702",
+        "start_page": 160,
+        "source_type": "مستشفى",
+        "address_raw": "JGWR+96H، Unnamed Road, الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": true,
+        "rating": 1,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "كافتيريا مستشفى علياء التخصصي",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "JF8M+PFP، Unnamed Road, أم درمان،، أم درمان، السودان",
+        "schedule": null,
+        "lat": 15.616827,
+        "lng": 32.483761,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16258204589301587981",
+        "start_page": 160,
+        "source_type": "مطعم وجبات سريعة",
+        "address_raw": "JF8M+PFP، Unnamed Road, أم درمان،، أم درمان، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 5,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مستشفى الشعب",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HGWM+WMP، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.597326,
+        "lng": 32.534201,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1111270572668391395",
+        "start_page": 160,
+        "source_type": "صيدلية",
+        "address_raw": "HGWM+WMP، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 4.8,
+        "reviews": 4,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مستشفى دار العلاج",
+        "phone": null,
+        "category": "HOSPITAL",
+        "address": "HHG5+QHH، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.576932,
+        "lng": 32.558963,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2841527669796716069",
+        "start_page": 160,
+        "source_type": "صيدلية",
+        "address_raw": "HHG5+QHH، الخرطوم، السودان",
+        "hours_raw": null,
+        "hours": {
+          "type": "unknown",
+          "raw": null
+        },
+        "phone_valid": null,
+        "rating": 3,
+        "reviews": 1,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    }
+  ]
+}
