@@ -8,7 +8,8 @@
     "build": "prisma generate && tsc",
     "start": "node dist/index.js",
     "start:prod": "prisma migrate deploy && node dist/index.js",
-    "lint": "eslint src/**/*.ts"
+    "lint": "eslint src/**/*.ts",
+    "db:seed:pharmacies": "node prisma/seed-pharmacies.js"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1187.0",
