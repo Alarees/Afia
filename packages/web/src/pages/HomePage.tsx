@@ -27,7 +27,7 @@ export default function HomePage() {
     e.preventDefault()
     const params = new URLSearchParams()
     if (searchText) params.set('q', searchText)
-    if (category === 'pharmacy') params.set('category', 'PHARMACY')
+    params.set('category', category === 'pharmacy' ? 'PHARMACY' : 'HEALTH')
     navigate(`/search?${params}`)
   }
 

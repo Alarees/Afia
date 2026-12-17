@@ -3,6 +3,7 @@ import { Router, Response } from 'express'
 import { prisma } from '../config/database'
 import { MedicalSpecialty, ListingStatus, ListingCategory } from '@prisma/client'
 import { isAvailableNow, isAvailableOnDay, isAvailableAtPeriod, Schedule } from '../utils/schedule'
+import { categoryWhere } from '../utils/categories'
 
 const router = Router()
 
@@ -10,7 +11,7 @@ const router = Router()
 //
 // Query params:
 //   q           — نص حر (اسم مكان أو طبيب)
-//   category    — HEALTH_CENTER | HOSPITAL | PHARMACY
+//   category    — HEALTH_CENTER | HOSPITAL | PHARMACY | HEALTH (مركز + مستشفى) — وتُقبل قائمة بفواصل
 //   specialty   — تخصص طبي
 //   stateId     — الولاية
 //   cityId      — المدينة
@@ -30,6 +31,11 @@ router.get('/', async (req, res: Response) => {
     availableNow,
   } = req.query as Record<string, string>
 
+  const catWhere = categoryWhere(category)
+  if (catWhere === null) {
+    return res.status(400).json({ message: 'الفئة غير صالحة' })
+  }
+
   const searchTerm = q?.trim()
 
   // ══════════════════════════════════════
@@ -45,6 +51,7 @@ router.get('/', async (req, res: Response) => {
               clinic: {
                 listing: {
                   status: ListingStatus.APPROVED,
+                  ...(catWhere && { category: catWhere }),
                   ...(stateId && { stateId }),
                   ...(cityId  && { cityId }),
                 },
@@ -81,7 +88,7 @@ router.get('/', async (req, res: Response) => {
     where: {
       status: ListingStatus.APPROVED,
       ...(searchTerm && { name: { contains: searchTerm, mode: 'insensitive' } }),
-      ...(category   && { category: category as ListingCategory }),
+      ...(catWhere && { category: catWhere }),
       ...(stateId    && { stateId }),
       ...(cityId     && { cityId }),
       // فلتر التخصص: يُظهر فقط المراكز التي تحتوي على عيادة بهذا التخصص

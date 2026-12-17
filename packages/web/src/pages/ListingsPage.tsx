@@ -32,9 +32,10 @@ export default function ListingsPage({ category }: Props) {
     enabled:  !!stateId,
   })
 
-  const catFilter: ListingCategory | undefined =
+  // المراكز الصحية = مركز + مستشفى (بدون الصيدليات)، الصيدليات = PHARMACY فقط
+  const catFilter: string | undefined =
     category === 'pharmacy' ? ListingCategory.PHARMACY
-    : category === 'health' ? undefined
+    : category === 'health' ? 'HEALTH'
     : undefined
 
   const { data, isLoading } = useQuery({

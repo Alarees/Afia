@@ -18,6 +18,7 @@ export default function SearchPage() {
   const [day,         setDay]         = useState(params.get('day')         ?? '')
   const [period,      setPeriod]      = useState(params.get('period')      ?? '')
   const [availNow,    setAvailNow]    = useState(params.get('availableNow') === 'true')
+  const category = params.get('category') ?? ''
   const [searched,    setSearched]    = useState(false)
 
   const { data: states } = useQuery({ queryKey: ['states'], queryFn: searchApi.getStates })
@@ -28,8 +29,9 @@ export default function SearchPage() {
   })
 
   const { data, isLoading, refetch } = useQuery({
-    queryKey: ['search', q, specialty, stateId, cityId, day, period, availNow],
+    queryKey: ['search', q, category, specialty, stateId, cityId, day, period, availNow],
     queryFn: () => searchApi.search({
+      category: category || undefined,
       q:            q || undefined,
       specialty:    specialty as MedicalSpecialty || undefined,
       stateId:      stateId  || undefined,

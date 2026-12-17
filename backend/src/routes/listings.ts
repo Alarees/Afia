@@ -8,6 +8,7 @@ import { deleteFromR2 } from '../config/r2'
 import { ListingCategory, ListingStatus } from '@prisma/client'
 import { isAvailableNow } from '../utils/schedule'
 import { parsePagination, parseEnum, safeJsonParse, isValidSchedule } from '../utils/validate'
+import { categoryWhere } from '../utils/categories'
 
 const router = Router()
 
@@ -22,7 +23,8 @@ router.get('/', optionalAuth, async (req: AuthRequest, res: Response) => {
 
   const { page, limit, skip } = parsePagination(req.query)
 
-  if (category && !parseEnum(ListingCategory, category)) {
+  const catWhere = categoryWhere(category)
+  if (catWhere === null) {
     return res.status(400).json({ message: 'الفئة غير صالحة' })
   }
 
@@ -31,9 +33,7 @@ router.get('/', optionalAuth, async (req: AuthRequest, res: Response) => {
     ...(search && {
       name: { contains: search, mode: 'insensitive' },
     }),
-    ...(category && {
-      category: category as ListingCategory,
-    }),
+    ...(catWhere && { category: catWhere }),
     ...(stateId && { stateId }),
     ...(cityId && { cityId }),
   }

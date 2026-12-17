@@ -62,7 +62,7 @@ export interface RefreshRequest {
 // ══════════════════════════════════════════════════════
 export interface ListingsQuery {
   search?:      string
-  category?:    ListingCategory
+  category?:    ListingCategory | 'HEALTH' | string  // HEALTH = مركز + مستشفى، وقائمة بفواصل مدعومة
   stateId?:     string
   cityId?:      string
   page?:        number
@@ -153,7 +153,7 @@ export interface UpdatePromotionRequest extends Partial<CreatePromotionRequest> 
 // ══════════════════════════════════════════════════════
 export interface SearchQuery {
   q?:            string   // نص حر (مكان أو طبيب)
-  category?:     ListingCategory
+  category?:     ListingCategory | 'HEALTH' | string
   specialty?:    MedicalSpecialty
   stateId?:      string
   cityId?:       string
