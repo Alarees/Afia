@@ -1,0 +1,20 @@
+{
+  "name": "عافية — الدليل الصحي السوداني",
+  "short_name": "عافية",
+  "description": "دليل المراكز الصحية والمستشفيات والصيدليات والأطباء في السودان",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0B7B6B",
+  "categories": ["health", "medical", "lifestyle"],
+  "icons": [
+    { "src": "/favicon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

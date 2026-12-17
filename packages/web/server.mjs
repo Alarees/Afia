@@ -56,6 +56,7 @@ const MIME = {
   '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp',
   '.ico': 'image/x-icon', '.json': 'application/json', '.woff': 'font/woff', '.woff2': 'font/woff2',
   '.txt': 'text/plain; charset=utf-8', '.map': 'application/json',
+  '.webmanifest': 'application/manifest+json', '.html': 'text/html; charset=utf-8',
 }
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
@@ -262,7 +263,9 @@ async function serveStatic(pathname, req, res) {
   try { s = await stat(file) } catch { return false }
   if (!s.isFile()) return false
   const type = MIME[path.extname(file)] || 'application/octet-stream'
-  const cache = pathname.startsWith('/assets/') ? 'public, max-age=31536000, immutable' : 'public, max-age=3600'
+  // sw.js يجب ألا يُخزَّن طويلاً حتى تصل تحديثات الـService Worker فوراً
+  const cache = pathname === '/sw.js' ? 'no-cache'
+    : pathname.startsWith('/assets/') ? 'public, max-age=31536000, immutable' : 'public, max-age=3600'
   res.writeHead(200, { 'content-type': type, 'cache-control': cache, 'content-length': s.size })
   if (req.method === 'HEAD') res.end()
   else createReadStream(file).pipe(res)
