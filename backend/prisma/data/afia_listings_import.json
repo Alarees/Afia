@@ -1,0 +1,4346 @@
+{
+  "model": "Listing",
+  "count": 155,
+  "items": [
+    {
+      "data": {
+        "name": "صيدلية الواحة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG2M+5GM، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600456,
+        "lng": 32.533787,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17081578026552225150",
+        "address_raw": "JG2M+5GM، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": true,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الخرطوم شرق",
+        "phone": "0915122880",
+        "category": "PHARMACY",
+        "address": "HGXM+X4W، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600023,
+        "lng": 32.532834,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9945402689211956896",
+        "address_raw": "HGXM+X4W، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية البلسم العالمية",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXH+HP2، السودان",
+        "schedule": null,
+        "lat": 15.598926,
+        "lng": 32.529265,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16496144019921059200",
+        "address_raw": "HGXH+HP2، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "22:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الشهيدة د. سلمى",
+        "phone": "0155770988",
+        "category": "PHARMACY",
+        "address": "JG2M+27Q، السودان",
+        "schedule": null,
+        "lat": 15.600088,
+        "lng": 32.533206,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12940599194742432705",
+        "address_raw": "JG2M+27Q، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "HMS Pharmacy",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG2P+44H، شارع المك نمر، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600292,
+        "lng": 32.5353,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3360480868846624357",
+        "address_raw": "JG2P+44H، شارع المك نمر، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "17:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 5:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية سابينا",
+        "phone": "0911181948",
+        "category": "PHARMACY",
+        "address": "JG2M+QVV، شارع المك نمر، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601975,
+        "lng": 32.534674,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13669765441869600010",
+        "address_raw": "JG2M+QVV، شارع المك نمر، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "22:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية كامل بيومي",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGRQ+73R، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.590745,
+        "lng": 32.537631,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10482213657818862223",
+        "address_raw": "HGRQ+73R، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "22:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية أبو المقداد",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGMP+P5G، السودان",
+        "schedule": null,
+        "lat": 15.58434,
+        "lng": 32.535439,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13845496772113604862",
+        "address_raw": "HGMP+P5G، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "12:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية المك نمر",
+        "phone": "0120762505",
+        "category": "PHARMACY",
+        "address": "HGJV+2VF, 15th St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.580053,
+        "lng": 32.544679,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12954438264351091304",
+        "address_raw": "HGJV+2VF, 15th St, الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية دكتور جميل",
+        "phone": "0155110099",
+        "category": "PHARMACY",
+        "address": null,
+        "schedule": null,
+        "lat": 15.594769,
+        "lng": 32.532382,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5636882214866443178",
+        "address_raw": "HGVJ+VXR, Unnamed Road،, الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "17:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 5:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": true,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية نور",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "9 Katharina St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.589721,
+        "lng": 32.531855,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14692011488870461485",
+        "address_raw": "9 Katharina St, الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "22:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية عثمان دقنة 2",
+        "phone": "0922769527",
+        "category": "PHARMACY",
+        "address": "HGXM+J2G، شارع الاسبتالية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599064,
+        "lng": 32.532569,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4571988098636971854",
+        "address_raw": "HGXM+J2G، شارع الاسبتالية، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية المك نمر",
+        "phone": "0917778826",
+        "category": "PHARMACY",
+        "address": "HHHF+242, Mecca Street, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.5775,
+        "lng": 32.57276,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10392605664566020566",
+        "address_raw": "HHHF+242, Mecca Street, الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية رهف الكبرى",
+        "phone": "0125190422",
+        "category": "PHARMACY",
+        "address": "HGXM+W27, Abu Sin St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599798,
+        "lng": 32.532596,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "917917703550883274",
+        "address_raw": "HGXM+W27, Abu Sin St, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية علياء",
+        "phone": "0913683333",
+        "category": "PHARMACY",
+        "address": "HHPF+WQJ، شارع الستين، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.587332,
+        "lng": 32.574387,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5776213496061026785",
+        "address_raw": "HHPF+WQJ، شارع الستين، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "12:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية بي & ان",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGMW+F5X، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.583729,
+        "lng": 32.545473,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2831000407058490264",
+        "address_raw": "HGMW+F5X، الخرطوم، السودان",
+        "hours_type": "24h",
+        "closes_at": null,
+        "hours_raw": "مفتوح على مدار الساعة",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية انعام Enaam pharmacy",
+        "phone": "0990074879",
+        "category": "PHARMACY",
+        "address": "HHW8+3GM، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.595248,
+        "lng": 32.566303,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17935191702593574763",
+        "address_raw": "HHW8+3GM، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الرياض الحديثة",
+        "phone": "0123886899",
+        "category": "PHARMACY",
+        "address": "HHV5+MXJ، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.594187,
+        "lng": 32.559804,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8795176046814855915",
+        "address_raw": "HHV5+MXJ، الخرطوم، السودان",
+        "hours_type": "24h",
+        "closes_at": null,
+        "hours_raw": "مفتوح على مدار الساعة",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ابن الملك",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHJC+CM2، شارع المشتل، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.581027,
+        "lng": 32.571651,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18102388713218543453",
+        "address_raw": "HHJC+CM2، شارع المشتل، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "01:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 1:00 ص",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الوسيلة 1",
+        "phone": "0993383900",
+        "category": "PHARMACY",
+        "address": "FF8M+CX4، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.466013,
+        "lng": 32.484941,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14948740675039957784",
+        "address_raw": "FF8M+CX4، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية سدن",
+        "phone": "0911092649",
+        "category": "PHARMACY",
+        "address": "HHWC+G25، السودان",
+        "schedule": null,
+        "lat": 15.596302,
+        "lng": 32.570115,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13613689944961989978",
+        "address_raw": "HHWC+G25، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الصيادلة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGX9+H3Q stadium bus station, 46th St، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.59897,
+        "lng": 32.517723,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5341780103862433498",
+        "address_raw": "HGX9+H3Q stadium bus station, 46th St، الخرطوم، السودان",
+        "hours_type": "24h",
+        "closes_at": null,
+        "hours_raw": "مفتوح على مدار الساعة",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية التسامح 2",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGMJ+G5V، السودان",
+        "schedule": null,
+        "lat": 15.583813,
+        "lng": 32.530425,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "854805577376523677",
+        "address_raw": "HGMJ+G5V، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية أبانوب",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFH+J58، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.624005,
+        "lng": 32.527971,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1057702204851071814",
+        "address_raw": "JGFH+J58، الخرطوم بحري، السودان",
+        "hours_type": "24h",
+        "closes_at": null,
+        "hours_raw": "مفتوح على مدار الساعة",
+        "delivery": true,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الديم",
+        "phone": "0183499543",
+        "category": "PHARMACY",
+        "address": "HG8J+W78، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.567276,
+        "lng": 32.530716,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9869797004414841961",
+        "address_raw": "HG8J+W78، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "02:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 2:00 ص",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية خدمة 24 ساعة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGMW+F5Q، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.583708,
+        "lng": 32.545481,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8641407465496557523",
+        "address_raw": "HGMW+F5Q، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية أبا يزيد",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HG9W+RR4، السودان",
+        "schedule": null,
+        "lat": 15.56953,
+        "lng": 32.547247,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8826854106314165555",
+        "address_raw": "HG9W+RR4، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ابو هريرة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JH55+GGM، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.608889,
+        "lng": 32.558824,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6121635205717516724",
+        "address_raw": "JH55+GGM، الخرطوم، السودان",
+        "hours_type": "24h",
+        "closes_at": null,
+        "hours_raw": "مفتوح على مدار الساعة",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الديوم الشرقية",
+        "phone": "0912323885",
+        "category": "PHARMACY",
+        "address": "HGHM+8J4، السودان",
+        "schedule": null,
+        "lat": 15.578271,
+        "lng": 32.534075,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7145020682085126125",
+        "address_raw": "HGHM+8J4، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الشريان الحديثة",
+        "phone": "0122122550",
+        "category": "PHARMACY",
+        "address": "HHV9+Q96، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.594523,
+        "lng": 32.568374,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17571617248092672933",
+        "address_raw": "HHV9+Q96، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ابو المقداد ١١",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHJ8+566، شارع المشتل، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.580413,
+        "lng": 32.565522,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6709240899096261118",
+        "address_raw": "HHJ8+566، شارع المشتل، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "22:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية القبله",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGFF+XWV، الحلة الجديدة، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.574954,
+        "lng": 32.524793,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6601569406507105087",
+        "address_raw": "HGFF+XWV، الحلة الجديدة، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية اورينت",
+        "phone": "0124157241",
+        "category": "PHARMACY",
+        "address": "JGGH+MCV، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.626744,
+        "lng": 32.528538,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3662916005537377989",
+        "address_raw": "JGGH+MCV، الخرطوم بحري، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ود الحوري",
+        "phone": "0918584211",
+        "category": "PHARMACY",
+        "address": "JH27+Q2W، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.602003,
+        "lng": 32.562517,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11661844947639174709",
+        "address_raw": "JH27+Q2W، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الوطن",
+        "phone": "0903552211",
+        "category": "PHARMACY",
+        "address": "HG9G+FC2، امتداد شارع الحرية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.568647,
+        "lng": 32.52601,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4023628611859324471",
+        "address_raw": "HG9G+FC2، امتداد شارع الحرية، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:30",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:30 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الأمانة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGFG+C27، السودان",
+        "schedule": null,
+        "lat": 15.573657,
+        "lng": 32.52502,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14558328717322235748",
+        "address_raw": "HGFG+C27، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية أبوالمقداد",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HG9G+XGG، السودان",
+        "schedule": null,
+        "lat": 15.569882,
+        "lng": 32.526332,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7090203522690172654",
+        "address_raw": "HG9G+XGG، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية حامد الحديثة Hamid pharmacy",
+        "phone": "0125033506",
+        "category": "PHARMACY",
+        "address": "JGFM+3Q7، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.622667,
+        "lng": 32.534409,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16584370087871184535",
+        "address_raw": "JGFM+3Q7، الخرطوم بحري، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "20:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 8:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الرباط",
+        "phone": "0121356590",
+        "category": "PHARMACY",
+        "address": "JH55+FVC، شارع المعرض، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.608686,
+        "lng": 32.559647,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11890794469820957362",
+        "address_raw": "JH55+FVC، شارع المعرض، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية شفق",
+        "phone": "0117991187",
+        "category": "PHARMACY",
+        "address": "HG9P+J4X، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.56912,
+        "lng": 32.535364,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2577315237441210115",
+        "address_raw": "HG9P+J4X، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية جونسون",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HG8V+CCP، شارع محمد نجيب، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.566077,
+        "lng": 32.54358,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15511057539233406972",
+        "address_raw": "HG8V+CCP، شارع محمد نجيب، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "الصيدلية الطبية الحديثة",
+        "phone": "0964406401",
+        "category": "PHARMACY",
+        "address": "HGCM+HXP، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.571469,
+        "lng": 32.534963,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "8817841786006256020",
+        "address_raw": "HGCM+HXP، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ريل",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": null,
+        "schedule": null,
+        "lat": 15.578555,
+        "lng": 32.572063,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11771020641297396514",
+        "address_raw": "HHHC+CRG, Algazaar Road, الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": true,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الام",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFM+7G7، الختمية، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.623255,
+        "lng": 32.533814,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1406889046192864170",
+        "address_raw": "JGFM+7G7، الختمية، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية المواجهة الشريفة",
+        "phone": "0120761976",
+        "category": "PHARMACY",
+        "address": "JH3C+VMR، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.604719,
+        "lng": 32.571639,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "929560156460752076",
+        "address_raw": "JH3C+VMR، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "22:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ايلان",
+        "phone": "0120614058",
+        "category": "PHARMACY",
+        "address": "JGHF+MXQ، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.629213,
+        "lng": 32.525034,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6998170949761339482",
+        "address_raw": "JGHF+MXQ، الخرطوم بحري، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "12:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية رابعة العداوية",
+        "phone": "0120715682",
+        "category": "PHARMACY",
+        "address": "HHXC+C3X، السودان",
+        "schedule": null,
+        "lat": 15.598605,
+        "lng": 32.570242,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17092315815828439773",
+        "address_raw": "HHXC+C3X، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "13:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 1:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدليه السعودي",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXM+PH8, 18th St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599286,
+        "lng": 32.533972,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15658225902556727692",
+        "address_raw": "HGXM+PH8, 18th St, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية التميز 2",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFH+R5J، الدناقلة، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.624597,
+        "lng": 32.527902,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9491031700256289566",
+        "address_raw": "JGFH+R5J، الدناقلة، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_type": "24h",
+        "closes_at": null,
+        "hours_raw": "مفتوح على مدار الساعة",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية باينوف",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HG8G+VXC، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.567184,
+        "lng": 32.527449,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1340718500112885901",
+        "address_raw": "HG8G+VXC، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "12:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية دكتورة رانية",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXH+CWW، السودان",
+        "schedule": null,
+        "lat": 15.598594,
+        "lng": 32.529789,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14454868265225331959",
+        "address_raw": "HGXH+CWW، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية علياء - السوق العربي",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG2H+HQV، شارع الشيخ مصطفى الأمين، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601527,
+        "lng": 32.529408,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5057256801248030336",
+        "address_raw": "JG2H+HQV، شارع الشيخ مصطفى الأمين، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية حي الجامعة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HJX8+FFJ، السودان",
+        "schedule": null,
+        "lat": 15.598717,
+        "lng": 32.616131,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6482743764572497077",
+        "address_raw": "HJX8+FFJ، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ريفان",
+        "phone": "0123043741",
+        "category": "PHARMACY",
+        "address": "HHG7+WVW، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.577358,
+        "lng": 32.564713,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9159965363222350816",
+        "address_raw": "HHG7+WVW، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:30",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:30 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الإمام البيهقي",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGC6+8X7، السودان",
+        "schedule": null,
+        "lat": 15.570784,
+        "lng": 32.512432,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17970757004926132050",
+        "address_raw": "HGC6+8X7، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية بت الافندي",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGHP+78C، الختمية، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.62817,
+        "lng": 32.535751,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1095222871859858123",
+        "address_raw": "JGHP+78C، الختمية، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الموانئ البحرية",
+        "phone": "0914835630",
+        "category": "PHARMACY",
+        "address": "JG2J+CFP، شارع 21 أكتوبر، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601056,
+        "lng": 32.531193,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15166493663348613224",
+        "address_raw": "JG2J+CFP، شارع 21 أكتوبر، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الرؤيه",
+        "phone": "0912686309",
+        "category": "PHARMACY",
+        "address": "HG9Q+Q4H، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.569457,
+        "lng": 32.537939,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14927041254871864839",
+        "address_raw": "HG9Q+Q4H، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية التامين المركزية(٣) شوامخ",
+        "phone": "0155775777",
+        "category": "PHARMACY",
+        "address": "JGPJ+P9H، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.636801,
+        "lng": 32.531041,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13073251771135467240",
+        "address_raw": "JGPJ+P9H، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "00:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 ص",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية البغدادي الحديثة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFJ+W5M، شارع المعونة، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.624829,
+        "lng": 32.530469,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5818914845511534035",
+        "address_raw": "JGFJ+W5M، شارع المعونة، الخرطوم بحري، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مركز الاماني",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGFM+8V7، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.573281,
+        "lng": 32.534665,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6710307711565882655",
+        "address_raw": "HGFM+8V7، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الشهيد علي عبدالفتاح",
+        "phone": "0120763434",
+        "category": "PHARMACY",
+        "address": "HGHR+4VC, 23th Street, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.577888,
+        "lng": 32.542121,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13771554474035053242",
+        "address_raw": "HGHR+4VC, 23th Street, الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية أبو حمامة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HG8G+XP2، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.567379,
+        "lng": 32.526769,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4926840853881692708",
+        "address_raw": "HG8G+XP2، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "23:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 11:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية المك نمر",
+        "phone": "0120762504",
+        "category": "PHARMACY",
+        "address": "JG2P+C2X، شارع المك نمر، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601104,
+        "lng": 32.535121,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4555452429999319855",
+        "address_raw": "JG2P+C2X، شارع المك نمر، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية يشفين 3",
+        "phone": "0912200080",
+        "category": "PHARMACY",
+        "address": "HGGR+QM5، شارع محمد نجيب، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.576882,
+        "lng": 32.541774,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11206549074794476739",
+        "address_raw": "HGGR+QM5، شارع محمد نجيب، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية العاصمة الحديثة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXJ+WH8, Sayed Abdul Rahman Ave, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599784,
+        "lng": 32.531465,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15612105689722286104",
+        "address_raw": "HGXJ+WH8, Sayed Abdul Rahman Ave, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية عبيرنا",
+        "phone": "0120340465",
+        "category": "PHARMACY",
+        "address": "HHG9+RM7، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.577077,
+        "lng": 32.569173,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7706012111228394601",
+        "address_raw": "HHG9+RM7، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ستيف انجيلو",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGQP+998، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.588456,
+        "lng": 32.535953,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7237620652621271373",
+        "address_raw": "HGQP+998، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الجودي",
+        "phone": "0123406988",
+        "category": "PHARMACY",
+        "address": "JGCQ+WW7، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.622381,
+        "lng": 32.539792,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11127510773389911099",
+        "address_raw": "JGCQ+WW7، الخرطوم بحري، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "22:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 10:00 م",
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية دوائي",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGMP+2C6، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.632585,
+        "lng": 32.536014,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6276637680586458624",
+        "address_raw": "JGMP+2C6، الخرطوم بحري، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "12:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 12:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الديم",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGWP+X6G، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.597431,
+        "lng": 32.535587,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9315526468137250626",
+        "address_raw": "HGWP+X6G، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مركز النيلين الطبي",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG2H+PXJ، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601772,
+        "lng": 32.529899,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16955442558554782002",
+        "address_raw": "JG2H+PXJ، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الهلالي في السودان",
+        "phone": "0900000000",
+        "category": "PHARMACY",
+        "address": "HHG9+8C6، السودان",
+        "schedule": null,
+        "lat": 15.575789,
+        "lng": 32.568504,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12039412706740825406",
+        "address_raw": "HHG9+8C6، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الهواري",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXJ+F29، شارع الاسبتالية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.598644,
+        "lng": 32.530106,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15592196508413091982",
+        "address_raw": "HGXJ+F29، شارع الاسبتالية، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية شروني",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGVJ+7Q6, 35th Ave, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.593168,
+        "lng": 32.531899,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17250713165467720899",
+        "address_raw": "HGVJ+7Q6, 35th Ave, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية رنا كير",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGPX+627، السودان",
+        "schedule": null,
+        "lat": 15.58553,
+        "lng": 32.547558,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16371218108182177157",
+        "address_raw": "HGPX+627، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية كير لايف 2",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHQF+986، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.588431,
+        "lng": 32.573296,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17256845162108544256",
+        "address_raw": "HHQF+986، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية زادا",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG2J+RF4، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.60201,
+        "lng": 32.531216,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1671813708280748504",
+        "address_raw": "JG2J+RF4، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية بيطرية",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HG89+FXR، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.566241,
+        "lng": 32.519894,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18170468549021695935",
+        "address_raw": "HG89+FXR، الخرطوم، السودان",
+        "hours_type": "closes_at",
+        "closes_at": "17:00",
+        "hours_raw": "مفتوح · يغلق عند الساعة 5:00 م",
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية يوني كير",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGRG+CVV, El Taiyer Izz Ed Din St S, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.591103,
+        "lng": 32.527135,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "13744920342156961784",
+        "address_raw": "HGRG+CVV, El Taiyer Izz Ed Din St S, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية المودة",
+        "phone": "0183770995",
+        "category": "PHARMACY",
+        "address": "JG2H+J8W, 19th St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.60151,
+        "lng": 32.528336,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17067946202104374161",
+        "address_raw": "JG2H+J8W, 19th St, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية فيوتشر",
+        "phone": "0120793632",
+        "category": "PHARMACY",
+        "address": "HHMC+JCX، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.584121,
+        "lng": 32.571152,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4241780783342145825",
+        "address_raw": "HHMC+JCX، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية التوبة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGWC+PM6، السودان",
+        "schedule": null,
+        "lat": 15.596837,
+        "lng": 32.521645,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12001810954854386034",
+        "address_raw": "HGWC+PM6، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مصرف المزارع",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG3H+CFW، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.603636,
+        "lng": 32.528699,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2867005464636726956",
+        "address_raw": "JG3H+CFW، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الوصفة الطبية",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGMQ+WJV، شارع احمد خير، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.584898,
+        "lng": 32.539029,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3533578427767896956",
+        "address_raw": "HGMQ+WJV، شارع احمد خير، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية أحبك ربي",
+        "phone": "0923656643",
+        "category": "PHARMACY",
+        "address": "HHW9+853، امتداد ناصر، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.595757,
+        "lng": 32.567912,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7882943419533370893",
+        "address_raw": "HHW9+853، امتداد ناصر، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الرائدة المتخصصة فرع الستين",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHVF+7CQ، امتداد ناصر، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.593224,
+        "lng": 32.573617,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14495942541291858862",
+        "address_raw": "HHVF+7CQ، امتداد ناصر، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية شوامخ المركزية رقم ٤",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGMH+97M, El Taiyer Izz Ed Din St S, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.583463,
+        "lng": 32.528243,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15812766188515632085",
+        "address_raw": "HGMH+97M, El Taiyer Izz Ed Din St S, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدليةسي في اس",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGRP+GHQ، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.591374,
+        "lng": 32.536491,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6365220199326321075",
+        "address_raw": "HGRP+GHQ، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الأم",
+        "phone": "0125797957",
+        "category": "PHARMACY",
+        "address": "JG2H+H4H، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601436,
+        "lng": 32.527865,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17834022337131252607",
+        "address_raw": "JG2H+H4H، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية أبو يوسف",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGCQ+HWX, Al Baladiya St, الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.621484,
+        "lng": 32.539851,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10758541884149712644",
+        "address_raw": "JGCQ+HWX, Al Baladiya St, الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية يستشفون",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGQM+WQ4، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.589798,
+        "lng": 32.53443,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9492235976551115142",
+        "address_raw": "HGQM+WQ4، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدليه حنتمه",
+        "phone": "0911256404",
+        "category": "PHARMACY",
+        "address": "شارع 21 أكتوبر، الخرطوم،، السودان",
+        "schedule": null,
+        "lat": 15.59888,
+        "lng": 32.519106,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7955045017438124074",
+        "address_raw": "شارع 21 أكتوبر، الخرطوم،، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية المك نمر - فرع الأملاك",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGCQ+H2M، شارع البلدية، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.621453,
+        "lng": 32.537549,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7412899007577673347",
+        "address_raw": "JGCQ+H2M، شارع البلدية، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الرعاية الشاملة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGWC+74H، السودان",
+        "schedule": null,
+        "lat": 15.59565,
+        "lng": 32.520371,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10137901839271249422",
+        "address_raw": "HGWC+74H، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ماما سميه",
+        "phone": "0903731687",
+        "category": "PHARMACY",
+        "address": "JH45+35G، شارع عبد الله الطيب، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.605164,
+        "lng": 32.557956,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15673263477058921214",
+        "address_raw": "JH45+35G، شارع عبد الله الطيب، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدليه اكتيف كير",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "صيدليه، السودان",
+        "schedule": null,
+        "lat": 15.59892,
+        "lng": 32.531738,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5285900765267254985",
+        "address_raw": "صيدليه، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية عبد الرحمن",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXJ+JW4، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599022,
+        "lng": 32.532329,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12298066935522564682",
+        "address_raw": "HGXJ+JW4، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الشهيدة نور 2",
+        "phone": "0912141585",
+        "category": "PHARMACY",
+        "address": "HGXF+HVF، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.598931,
+        "lng": 32.524692,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3900941509169354074",
+        "address_raw": "HGXF+HVF، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الصبار",
+        "phone": "0118877779",
+        "category": "PHARMACY",
+        "address": "JGFH+RJ9، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.624525,
+        "lng": 32.52912,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14273437582000909406",
+        "address_raw": "JGFH+RJ9، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الفوز الحديثة",
+        "phone": "0123062619",
+        "category": "PHARMACY",
+        "address": "HGCG+J45، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.571515,
+        "lng": 32.525411,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9243379807319080259",
+        "address_raw": "HGCG+J45، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية برجيل",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": null,
+        "schedule": null,
+        "lat": 15.570396,
+        "lng": 32.535152,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "163171307134648531",
+        "address_raw": "HGCP+532, Unnamed Road, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": true,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية البلدية",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGCQ+FJ8، شارع البلدية، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.621195,
+        "lng": 32.539078,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12207587610070151189",
+        "address_raw": "JGCQ+FJ8، شارع البلدية، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية بحري الحديثة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGCM+MV8، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.621684,
+        "lng": 32.534692,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16130785227344180250",
+        "address_raw": "JGCM+MV8، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية المقابلي",
+        "phone": "0918288019",
+        "category": "PHARMACY",
+        "address": "JG2G+4H6، شارع 21 أكتوبر، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600282,
+        "lng": 32.526399,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7631856438950619577",
+        "address_raw": "JG2G+4H6، شارع 21 أكتوبر، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الصحة للجميع",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG5Q+M79، شارع الجامعة، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.609191,
+        "lng": 32.53823,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "12355582327655255982",
+        "address_raw": "JG5Q+M79، شارع الجامعة، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مستشفي الشرطة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": null,
+        "schedule": null,
+        "lat": 15.611232,
+        "lng": 32.558287,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16366291027493952696",
+        "address_raw": "JH65+F8V، Unnamed Road، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": true,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الإمدادات الطبية",
+        "phone": "0998798595",
+        "category": "PHARMACY",
+        "address": "JGFH+WQ5، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.624763,
+        "lng": 32.529479,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "777920369488360246",
+        "address_raw": "JGFH+WQ5، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الزعيم",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFJ+24J، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.62258,
+        "lng": 32.530294,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5997204389754636512",
+        "address_raw": "JGFJ+24J، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الشهيدة إسراء",
+        "phone": "0966239191",
+        "category": "PHARMACY",
+        "address": "JH26+8X3، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600756,
+        "lng": 32.562411,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7218877914439641293",
+        "address_raw": "JH26+8X3، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية البلسم",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFM+36C، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.622779,
+        "lng": 32.533027,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11259206104602091383",
+        "address_raw": "JGFM+36C، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الرواسي",
+        "phone": "0912327714",
+        "category": "PHARMACY",
+        "address": "HHG5+6W2, شارع عبيد ختم، الخرطوم،،, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.57551,
+        "lng": 32.559765,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6496625559290684648",
+        "address_raw": "HHG5+6W2, شارع عبيد ختم، الخرطوم،،, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية نمره ودالشيخ",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGGH+MR6، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.626658,
+        "lng": 32.529525,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9508288157319291640",
+        "address_raw": "JGGH+MR6، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية جادان",
+        "phone": "0922887273",
+        "category": "PHARMACY",
+        "address": "HG9V+R5H، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.569558,
+        "lng": 32.542987,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2868660616840140809",
+        "address_raw": "HG9V+R5H، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية رزينة",
+        "phone": "0913682259",
+        "category": "PHARMACY",
+        "address": "JH48+WF5، السودان",
+        "schedule": null,
+        "lat": 15.607289,
+        "lng": 32.566248,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1843253003046937289",
+        "address_raw": "JH48+WF5، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية ويل بلس",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHP6+843، شارع أوماك، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.585826,
+        "lng": 32.560271,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18398103599173965807",
+        "address_raw": "HHP6+843، شارع أوماك، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية المصطفى للخدمات البيطرية",
+        "phone": "0911160326",
+        "category": "PHARMACY",
+        "address": "JG2C+6WP Al Souq، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600609,
+        "lng": 32.522318,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5490028247626114614",
+        "address_raw": "JG2C+6WP Al Souq، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مركز افريقيا",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGPW+6JW، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.585603,
+        "lng": 32.546571,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5685866436857226607",
+        "address_raw": "HGPW+6JW، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلة الموعد",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HG9J+2V2، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.567508,
+        "lng": 32.532136,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2508217198242370499",
+        "address_raw": "HG9J+2V2، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية علياء",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFH+XH7، الدناقلة، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.624919,
+        "lng": 32.528914,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1751533495339694733",
+        "address_raw": "JGFH+XH7، الدناقلة، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الحكمة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": null,
+        "schedule": null,
+        "lat": 15.624273,
+        "lng": 32.529427,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2846639490880790315",
+        "address_raw": "JGFH+PQ4، Unnamed Road, الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": true,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية التداوي",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JH25+2GV، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600117,
+        "lng": 32.558809,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7864328357618635580",
+        "address_raw": "JH25+2GV، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية نور الأم",
+        "phone": "0912389612",
+        "category": "PHARMACY",
+        "address": "JGFM+HGC، موقف الحاج يوسف، الخرطوم بحري،، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.623982,
+        "lng": 32.533763,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "11529035932344578069",
+        "address_raw": "JGFM+HGC، موقف الحاج يوسف، الخرطوم بحري،، الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية زون 117",
+        "phone": "0120797321",
+        "category": "PHARMACY",
+        "address": "شارع 117، الرياض، الخرطوم،, السودان",
+        "schedule": null,
+        "lat": 15.573613,
+        "lng": 32.56887,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9772986220772425800",
+        "address_raw": "شارع 117، الرياض، الخرطوم،, السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الدكتور نبيل",
+        "phone": "0183576520",
+        "category": "PHARMACY",
+        "address": "HGGM+GQP، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.576373,
+        "lng": 32.534435,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4318022883168722970",
+        "address_raw": "HGGM+GQP، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية زمزم المركزية",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": null,
+        "schedule": null,
+        "lat": 15.624366,
+        "lng": 32.528693,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16024365869124461685",
+        "address_raw": "JGFH+PFP، Unnamed Road, الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": true,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية بوتس",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHH9+Q52، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.579398,
+        "lng": 32.567893,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9029244695340194232",
+        "address_raw": "HHH9+Q52، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الختمية",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGCP+CHM، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.621082,
+        "lng": 32.536419,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10613612393552161777",
+        "address_raw": "JGCP+CHM، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الروى -Alrawa Pharmacy",
+        "phone": "0100700813",
+        "category": "PHARMACY",
+        "address": "بحري _ الدروشاب شمال محطة 5 (البسط), Khartoum North, Khartoum، السودان",
+        "schedule": null,
+        "lat": 15.623898,
+        "lng": 32.530754,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9387730959646058706",
+        "address_raw": "بحري _ الدروشاب شمال محطة 5 (البسط), Khartoum North, Khartoum، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية المك نمر شارع افريقيا",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHC2+8FG، العمارات، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.570825,
+        "lng": 32.551214,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2755579094334171551",
+        "address_raw": "HHC2+8FG، العمارات، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الفجر الديم",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HG9P+467، تقاطع بشدار الديوم الشرقية، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.567817,
+        "lng": 32.535554,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10822400462544647353",
+        "address_raw": "HG9P+467، تقاطع بشدار الديوم الشرقية، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الأمة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXJ+F6J، شارع الاسبتالية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.598706,
+        "lng": 32.530509,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1805894245594310147",
+        "address_raw": "HGXJ+F6J، شارع الاسبتالية، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الفارابي",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXM+M7C، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.599184,
+        "lng": 32.53313,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "15873344304117046106",
+        "address_raw": "HGXM+M7C، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية د. وهيب الحديثة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFH+P8X، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.624387,
+        "lng": 32.528374,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2922193358788554880",
+        "address_raw": "JGFH+P8X، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية علاء الدين",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFJ+986، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.623408,
+        "lng": 32.530714,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16345084801304488845",
+        "address_raw": "JGFJ+986، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية د. سيف",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGPJ+663, El Taiyer Zulfu St S, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.585516,
+        "lng": 32.530538,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3560102707291414109",
+        "address_raw": "HGPJ+663, El Taiyer Zulfu St S, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الرائدة المتخصصة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG23+CRQ، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601125,
+        "lng": 32.504574,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "956103342944166732",
+        "address_raw": "JG23+CRQ، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الضواحي",
+        "phone": "0126928833",
+        "category": "PHARMACY",
+        "address": "JGFJ+Q2C، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.624444,
+        "lng": 32.530007,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "3218419662496392865",
+        "address_raw": "JGFJ+Q2C، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الدواء الدائري 4",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGGJ+G4P، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.626403,
+        "lng": 32.530329,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7161655368407373204",
+        "address_raw": "JGGJ+G4P، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية السودان",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXJ+HP6، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.59892,
+        "lng": 32.531738,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "14905755787850076195",
+        "address_raw": "HGXJ+HP6، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية نون",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGXJ+G82، شارع الاسبتالية، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.598776,
+        "lng": 32.530779,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16916545223413001010",
+        "address_raw": "HGXJ+G82، شارع الاسبتالية، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية علياء",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHG7+H77، الرياض، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.576409,
+        "lng": 32.563221,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "4594952151692267591",
+        "address_raw": "HHG7+H77، الرياض، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية آيدِن 2",
+        "phone": "0906616333",
+        "category": "PHARMACY",
+        "address": "HHXC+RJ5، شارع محمد صلاح الدين، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.59951,
+        "lng": 32.571615,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "18247329630230410018",
+        "address_raw": "HHXC+RJ5، شارع محمد صلاح الدين، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مستشفى الشعب",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGWM+WMP، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.597326,
+        "lng": 32.534201,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "1111270572668391395",
+        "address_raw": "HGWM+WMP، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الفيض البيطرية",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG2C+8R7، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.600758,
+        "lng": 32.521913,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10745032980131484095",
+        "address_raw": "JG2C+8R7، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية غلوريا",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JH56+89W، برى المحس، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.608364,
+        "lng": 32.560887,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "7945728903439776771",
+        "address_raw": "JH56+89W، برى المحس، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الحكمة الجديدة",
+        "phone": "0912381814",
+        "category": "PHARMACY",
+        "address": "HG7P+6M7، الديوم الشرقية، الخرطوم،، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.563034,
+        "lng": 32.536661,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "179014729323945633",
+        "address_raw": "HG7P+6M7، الديوم الشرقية، الخرطوم،، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "Mawada Pharmacy",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG2H+J8W، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.60151,
+        "lng": 32.528336,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "17630479293966638245",
+        "address_raw": "JG2H+J8W، شارع الشيخ مصطفى الأمين، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "Pharmacy",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HGWQ+4FW، السودان",
+        "schedule": null,
+        "lat": 15.59535,
+        "lng": 32.538696,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "5948690255321086422",
+        "address_raw": "HGWQ+4FW، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية مستشفى دار العلاج",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHG5+QHH، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.576932,
+        "lng": 32.558963,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "2841527669796716069",
+        "address_raw": "HHG5+QHH، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية الأشعري البيطرية",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JG2C+HQ5, Eltijani Elmahi St, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.601377,
+        "lng": 32.521937,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "9821053898858387543",
+        "address_raw": "JG2C+HQ5, Eltijani Elmahi St, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية بان الشاملة",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": null,
+        "schedule": null,
+        "lat": 15.624284,
+        "lng": 32.529428,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "6366251824013120361",
+        "address_raw": "JGFH+PQ9، Unnamed Road, الخرطوم بحري،، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": true,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية رودينا",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "HHQ6+37R, Al Safa Rd, الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.58775,
+        "lng": 32.56072,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "10850379306502549865",
+        "address_raw": "HHQ6+37R, Al Safa Rd, الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية د.ميشو",
+        "phone": "0123674766",
+        "category": "PHARMACY",
+        "address": "HHW5+M9P، شارع عبيد ختم، الخرطوم، السودان",
+        "schedule": null,
+        "lat": 15.596714,
+        "lng": 32.558437,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "793606394615422501",
+        "address_raw": "HHW5+M9P، شارع عبيد ختم، الخرطوم، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": true,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    },
+    {
+      "data": {
+        "name": "صيدلية حاجه حبيبه",
+        "phone": null,
+        "category": "PHARMACY",
+        "address": "JGFH+38Q، الخرطوم بحري، السودان",
+        "schedule": null,
+        "lat": 15.622709,
+        "lng": 32.528373,
+        "stateNameAr": "الخرطوم",
+        "cityId": null,
+        "status": "PENDING",
+        "logoUrl": null,
+        "submittedById": null
+      },
+      "meta": {
+        "place_id": "16629063061880767346",
+        "address_raw": "JGFH+38Q، الخرطوم بحري، السودان",
+        "hours_type": "unknown",
+        "closes_at": null,
+        "hours_raw": null,
+        "delivery": false,
+        "phone_valid": null,
+        "address_incomplete": false,
+        "source": "google_local_serpapi",
+        "verified": false
+      }
+    }
+  ]
+}
