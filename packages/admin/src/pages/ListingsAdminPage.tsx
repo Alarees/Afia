@@ -18,7 +18,7 @@ export default function ListingsAdminPage() {
 
   const { data, isLoading } = useQuery({
     queryKey: ['admin-listings', category, stateId, status, page],
-    queryFn:  () => listingsApi.getAll({ category, stateId, status, page }),
+    queryFn:  () => listingsApi.getAdminAll({ category, stateId, status, page }),
   })
 
   const deleteMut = useMutation({

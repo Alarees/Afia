@@ -55,8 +55,12 @@ export const dashboardApi = {
 
 // Listings
 export const listingsApi = {
+  // عام: المراكز المعتمدة فقط (للبحث في نماذج الإضافة)
   getAll:     (params: Record<string, any> = {}) =>
     req<{ data: any[]; pagination: any }>(`/listings${buildQuery(params)}`),
+  // الأدمن: كل الحالات مع فلاتر الحالة والفئة والولاية والترقيم
+  getAdminAll: (params: Record<string, any> = {}) =>
+    req<{ data: any[]; pagination: any }>(`/admin/listings${buildQuery(params)}`),
   getPending: () => req<any[]>('/admin/pending'),
   approve:    (id: string, note?: string) =>
     req<any>(`/admin/${id}/approve`, { method: 'PATCH', body: JSON.stringify({ note }) }),
@@ -89,7 +93,7 @@ export const clinicsApi = {
 
 // Doctors
 export const doctorsApi = {
-  getAll:  (params: Record<string, any> = {}) => req<any[]>(`/doctors${buildQuery(params)}`),
+  getAll:  (params: Record<string, any> = {}) => req<any[]>(`/admin/doctors${buildQuery(params)}`),
   create:  (body: { name: string; specialty: string; phone?: string }) =>
     req<any>('/doctors', { method: 'POST', body: JSON.stringify(body) }),
   update:  (id: string, body: Partial<{ name: string; specialty: string; phone: string }>) =>
@@ -99,7 +103,7 @@ export const doctorsApi = {
 
 // Promotions
 export const promotionsApi = {
-  getAll:  () => req<any[]>('/promotions'),
+  getAll:  () => req<any[]>('/admin/promotions'),
   create:  (body: {
     listingId: string; title: string; description?: string
     type: string; startDate?: string; endDate?: string
@@ -124,5 +128,5 @@ export const geoApi = {
 // Clinics — الحصول على جميع العيادات مع فلتر
 export const clinicsAllApi = {
   getAll: (params: Record<string, any> = {}) =>
-    req<any[]>(`/clinics${buildQuery(params)}`),
+    req<any[]>(`/admin/clinics${buildQuery(params)}`),
 }
