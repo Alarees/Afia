@@ -244,6 +244,18 @@ async function getSitemap(res, headOnly) {
   return send(res, 200, 'application/xml; charset=utf-8', sitemapCache.xml, headOnly, 'public, max-age=3600')
 }
 
+// Digital Asset Links لربط التطبيق (TWA على Google Play) بالموقع.
+// يُفعَّل بمتغيرات بيئة: TWA_PACKAGE_NAME و TWA_SHA256_FINGERPRINTS (بصمات مفصولة بفواصل).
+function assetLinks() {
+  const pkg = process.env.TWA_PACKAGE_NAME
+  const prints = (process.env.TWA_SHA256_FINGERPRINTS || '').split(',').map((v) => v.trim()).filter(Boolean)
+  if (!pkg || prints.length === 0) return null
+  return JSON.stringify([{
+    relation: ['delegate_permission/common.handle_all_urls'],
+    target: { namespace: 'android_app', package_name: pkg, sha256_cert_fingerprints: prints },
+  }])
+}
+
 const ROBOTS = `User-agent: *
 Allow: /
 
@@ -289,6 +301,11 @@ const server = http.createServer(async (req, res) => {
     if (pathname === '/healthz') return send(res, 200, 'text/plain; charset=utf-8', 'ok', headOnly)
     if (pathname === '/robots.txt') return send(res, 200, 'text/plain; charset=utf-8', ROBOTS, headOnly, 'public, max-age=3600')
     if (pathname === '/sitemap.xml') return getSitemap(res, headOnly)
+    if (pathname === '/.well-known/assetlinks.json') {
+      const body = assetLinks()
+      if (!body) return send(res, 404, 'text/plain; charset=utf-8', 'Not Found', headOnly)
+      return send(res, 200, 'application/json; charset=utf-8', body, headOnly, 'public, max-age=3600')
+    }
 
     if (await serveStatic(pathname, req, res)) return
 
