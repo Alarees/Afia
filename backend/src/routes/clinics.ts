@@ -5,6 +5,7 @@ import { prisma } from '../config/database'
 import { authenticate, requireAdmin, AuthRequest } from '../middleware/auth'
 import { MedicalSpecialty, ListingStatus } from '@prisma/client'
 import { isClinicAvailableNow, Schedule } from '../utils/schedule'
+import { buildClinicPostDraft, postClinicToFacebook, getFacebookConfig, FacebookError } from '../utils/facebook'
 
 const router = Router()
 
@@ -265,6 +266,54 @@ router.delete(
       },
     })
     res.json({ message: 'تم إزالة الطبيب من العيادة' })
+  }
+)
+
+// ── GET /clinics/:id/facebook/draft — معاينة منشور فيسبوك (أدمن فقط)
+router.get('/:id/facebook/draft', authenticate, requireAdmin, async (req: AuthRequest, res: Response) => {
+  const draft = await buildClinicPostDraft(req.params.id)
+  if (!draft) return res.status(404).json({ message: 'العيادة غير موجودة' })
+
+  const clinic = await prisma.clinic.findUnique({
+    where: { id: req.params.id },
+    select: { fbPostId: true, fbPostedAt: true },
+  })
+
+  res.json({
+    ...draft,
+    fbConfigured: !!getFacebookConfig(),
+    alreadyPosted: !!clinic?.fbPostId,
+    fbPostId: clinic?.fbPostId ?? null,
+    fbPostedAt: clinic?.fbPostedAt ?? null,
+  })
+})
+
+// ── POST /clinics/:id/facebook — نشر المنشور بعد التحرير (أدمن فقط)
+router.post(
+  '/:id/facebook',
+  authenticate,
+  requireAdmin,
+  [
+    body('message')
+      .isString().withMessage('نص المنشور مطلوب')
+      .bail()
+      .trim()
+      .notEmpty().withMessage('نص المنشور فارغ')
+      .isLength({ max: 5000 }).withMessage('نص المنشور طويل جداً'),
+  ],
+  async (req: AuthRequest, res: Response) => {
+    const errors = validationResult(req)
+    if (!errors.isEmpty()) return res.status(400).json({ errors: errors.array() })
+
+    try {
+      const { postId, postedAt } = await postClinicToFacebook(req.params.id, req.body.message)
+      res.status(201).json({ postId, postedAt, message: 'تم نشر المنشور على فيسبوك' })
+    } catch (err) {
+      if (err instanceof FacebookError) {
+        return res.status(err.status).json({ message: err.message })
+      }
+      throw err
+    }
   }
 )
 

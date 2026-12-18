@@ -5,6 +5,7 @@ import { clinicsApi, clinicsAllApi, doctorsApi, listingsApi } from '@/lib/api'
 import { MedicalSpecialty, SPECIALTY_OPTIONS, WEEK_DAYS, getSpecialtyLabel, getSpecialtyIcon, getCategoryIcon } from '@/shared/index'
 import { PageHeader, ConfirmDialog } from '@/components/common/StatusBadge'
 import Modal from '@/components/common/Modal'
+import FacebookPostModal from '@/components/clinics/FacebookPostModal'
 
 type Tab = 'list' | 'add'
 type Schedule = { days: string[]; timeFrom: string; timeTo: string }
@@ -29,6 +30,9 @@ export default function ClinicsAdminPage() {
 
   // ── تعديل مواعيد ────────────────────────────────────────
   const [editSchedule, setEditSchedule] = useState<{ clinicId: string; doctorId: string; schedule: Schedule } | null>(null)
+
+  // ── نشر فيسبوك ─────────────────────────────────────────
+  const [fbClinic, setFbClinic] = useState<{ id: string; name: string } | null>(null)
 
   // ── حذف ─────────────────────────────────────────────────
   const [deleteClinicId, setDeleteClinicId] = useState<string | null>(null)
@@ -176,6 +180,16 @@ export default function ClinicsAdminPage() {
                         </p>
                       </div>
                       <div className="flex gap-2">
+                        {clinic.fbPostId ? (
+                          <span className="text-xs bg-green-50 text-green-700 border border-green-200 px-3 py-1.5 rounded-lg font-cairo">
+                            ✓ منشور على فيسبوك
+                          </span>
+                        ) : (
+                          <button onClick={() => setFbClinic({ id: clinic.id, name: clinic.name })}
+                            className="text-xs bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 px-3 py-1.5 rounded-lg font-cairo transition-colors">
+                            📘 إنشاء منشور
+                          </button>
+                        )}
                         <button onClick={() => setAddDoctorClinicId(clinic.id)}
                           className="text-xs bg-teal-50 text-teal-700 hover:bg-teal-100 border border-teal-200 px-3 py-1.5 rounded-lg font-cairo transition-colors">
                           + طبيب
@@ -307,6 +321,12 @@ export default function ClinicsAdminPage() {
       )}
 
       {/* ── نافذة إضافة طبيب ── */}
+      <FacebookPostModal
+        clinicId={fbClinic?.id ?? null}
+        clinicName={fbClinic?.name}
+        onClose={() => setFbClinic(null)}
+      />
+
       <Modal open={!!addDoctorClinicId} onClose={() => setAddDoctorClinicId(null)} title="إضافة طبيب للعيادة" size="md">
         <div className="space-y-4">
           <div>

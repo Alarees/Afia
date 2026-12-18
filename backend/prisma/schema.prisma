@@ -153,6 +153,10 @@ model Clinic {
   createdAt DateTime       @default(now()) @map("created_at")
   updatedAt DateTime       @updatedAt @map("updated_at")
 
+  // نشر فيسبوك (يُملأ عند نشر منشور العيادة من لوحة الأدمن)
+  fbPostId   String?   @map("fb_post_id")
+  fbPostedAt DateTime? @map("fb_posted_at")
+
   listing       Listing         @relation(fields: [listingId], references: [id], onDelete: Cascade)
   clinicDoctors ClinicDoctor[]
 

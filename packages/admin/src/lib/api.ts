@@ -72,6 +72,9 @@ export const clinicsApi = {
   create:       (body: { listingId: string; name: string; specialty: string }) =>
     req<any>('/clinics', { method: 'POST', body: JSON.stringify(body) }),
   delete:       (id: string) => req<any>(`/clinics/${id}`, { method: 'DELETE' }),
+  facebookDraft:   (id: string) => req<any>(`/clinics/${id}/facebook/draft`),
+  facebookPublish: (id: string, message: string) =>
+    req<any>(`/clinics/${id}/facebook`, { method: 'POST', body: JSON.stringify({ message }) }),
   addDoctor:    (clinicId: string, doctorId: string, schedule: object) =>
     req<any>(`/clinics/${clinicId}/doctors`, {
       method: 'POST', body: JSON.stringify({ doctorId, schedule }),
