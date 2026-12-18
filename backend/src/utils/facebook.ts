@@ -100,14 +100,16 @@ export async function buildClinicPostDraft(clinicId: string): Promise<ClinicPost
   })
 
   const message = [
-    `🏥 ${clinic.name}`,
-    `📍 ${listing.name}${location ? ` — ${location}` : ''}`,
-    `${spec.icon} التخصص: ${spec.label}`,
+    `🏥 ${listing.name}${location ? ` — ${location}` : ''}`,
+    '',
+    `يسعدنا أن نعلن عن ${clinic.name} ${spec.icon}`,
+    `لتقديم خدمات ${spec.label} لكم، ونحن هنا لنهتم بصحتكم.`,
     '',
     doctorLines.length
-      ? `👨‍⚕️ الأطباء والمواعيد:\n${doctorLines.join('\n')}`
-      : '👨‍⚕️ سيتم الإعلان عن الأطباء ومواعيدهم قريباً',
+      ? `👨‍⚕️ فريقنا من الأطباء ومواعيدهم:\n${doctorLines.join('\n')}`
+      : '👨‍⚕️ سنعلن عن الأطباء ومواعيدهم قريباً.',
     '',
+    `لا تترددوا في زيارتنا أو الاستفسار. 💚`,
     `🔗 تفاصيل المركز: ${link}`,
     '',
     '#عافية #السودان',
