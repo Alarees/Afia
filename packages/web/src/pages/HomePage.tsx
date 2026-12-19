@@ -3,10 +3,19 @@ import { useDocumentMeta } from '../lib/useDocumentMeta'
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
-import { MedicalSpecialty } from '@/shared/index'
+import { MedicalSpecialty, SPECIALTY_META } from '@/shared/index'
 import { listingsApi, promotionsApi, clinicsApi } from '@/lib/api'
 import ListingCard from '@/components/common/ListingCard'
 import SpecialtyGrid from '@/components/common/SpecialtyGrid'
+
+// التخصصات المعروضة في الشريط السريع للصفحة الرئيسية
+const QUICK_SPECIALTIES: MedicalSpecialty[] = [
+  MedicalSpecialty.DENTISTRY,
+  MedicalSpecialty.PEDIATRICS,
+  MedicalSpecialty.CARDIOLOGY,
+  MedicalSpecialty.OPHTHALMOLOGY,
+  MedicalSpecialty.ORTHOPEDICS,
+]
 
 export default function HomePage() {
   useDocumentMeta('عافية — الدليل الصحي السوداني')
@@ -86,13 +95,13 @@ export default function HomePage() {
           {/* روابط سريعة */}
           <div className="flex flex-wrap justify-center gap-2 mt-4">
             <span className="text-teal-200 text-sm font-ibm">بحث سريع:</span>
-            {['🦷 أسنان', '👶 أطفال', '❤️ قلب', '👁️ عيون', '🦴 عظام'].map((tag) => (
+            {QUICK_SPECIALTIES.map((sp) => (
               <button
-                key={tag}
-                onClick={() => navigate(`/search?q=${tag.split(' ')[1]}`)}
+                key={sp}
+                onClick={() => handleSpecialty(sp)}
                 className="text-sm bg-white/20 hover:bg-white/30 px-3 py-1 rounded-full font-cairo transition-colors"
               >
-                {tag}
+                {SPECIALTY_META[sp].icon} {SPECIALTY_META[sp].label}
               </button>
             ))}
             <button
