@@ -163,9 +163,13 @@ export interface SearchQuery {
   day?:          string
   period?:       'morning' | 'evening'
   availableNow?: boolean
+  page?:         number
+  limit?:        number
 }
 
-export interface SearchResponse extends SearchResults {}
+export interface SearchResponse extends SearchResults {
+  pagination: { total: number; page: number; limit: number; pages: number }
+}
 
 // ══════════════════════════════════════════════════════
 // ADMIN — لوحة الإدارة

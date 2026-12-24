@@ -1,7 +1,8 @@
 import { useDocumentMeta } from '../lib/useDocumentMeta'
 import { listingPath } from '../lib/listingPath'
 // src/pages/SearchPage.tsx
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
+import Pager from '@/components/common/Pager'
 import { useSearchParams, Link } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
 import { MedicalSpecialty, SPECIALTY_OPTIONS, WEEK_DAYS, getCategoryIcon, getCategoryLabel, getSpecialtyIcon, getSpecialtyLabel } from '@/shared/index'
@@ -19,7 +20,11 @@ export default function SearchPage() {
   const [period,      setPeriod]      = useState(params.get('period')      ?? '')
   const [availNow,    setAvailNow]    = useState(params.get('availableNow') === 'true')
   const category = params.get('category') ?? ''
-  const [searched,    setSearched]    = useState(false)
+  const [submitted,   setSubmitted]   = useState(false)
+
+  // النتائج تتبع الرابط: الفلاتر المطبقة ورقم الصفحة
+  const searched = submitted || params.toString() !== ''
+  const page     = Math.max(1, parseInt(params.get('page') || '1', 10) || 1)
 
   const { data: states } = useQuery({ queryKey: ['states'], queryFn: searchApi.getStates })
   const { data: cities } = useQuery({
@@ -28,30 +33,27 @@ export default function SearchPage() {
     enabled:  !!stateId,
   })
 
-  const { data, isLoading, refetch } = useQuery({
-    queryKey: ['search', q, category, specialty, stateId, cityId, day, period, availNow],
+  const { data, isLoading } = useQuery({
+    queryKey: ['search', params.toString()],
     queryFn: () => searchApi.search({
-      category: category || undefined,
-      q:            q || undefined,
-      specialty:    specialty as MedicalSpecialty || undefined,
-      stateId:      stateId  || undefined,
-      cityId:       cityId   || undefined,
-      day:          day      || undefined,
-      period:       period as 'morning' | 'evening' || undefined,
-      availableNow: availNow || undefined,
+      category:     category || undefined,
+      q:            params.get('q') || undefined,
+      specialty:    (params.get('specialty') || undefined) as MedicalSpecialty | undefined,
+      stateId:      params.get('stateId') || undefined,
+      cityId:       params.get('cityId') || undefined,
+      day:          params.get('day') || undefined,
+      period:       (params.get('period') || undefined) as 'morning' | 'evening' | undefined,
+      availableNow: params.get('availableNow') === 'true' || undefined,
+      page,
     }),
-    enabled: false,
+    enabled: searched,
   })
-
-  // تشغيل البحث تلقائياً إذا كانت هناك params في الـ URL
-  useEffect(() => {
-    if (params.toString()) { setSearched(true); refetch() }
-  }, [])
 
   function handleSearch(e: React.FormEvent) {
     e.preventDefault()
-    setSearched(true)
+    setSubmitted(true)
     const next = new URLSearchParams()
+    if (category)  next.set('category', category)
     if (q)         next.set('q', q)
     if (specialty) next.set('specialty', specialty)
     if (stateId)   next.set('stateId', stateId)
@@ -60,7 +62,23 @@ export default function SearchPage() {
     if (period)    next.set('period', period)
     if (availNow)  next.set('availableNow', 'true')
     setParams(next)
-    refetch()
+  }
+
+  function pageParams(n: number) {
+    const next = new URLSearchParams(params)
+    if (n > 1) next.set('page', String(n)); else next.delete('page')
+    return next
+  }
+
+  function goToPage(n: number) {
+    setSubmitted(true)
+    setParams(pageParams(n))
+    window.scrollTo({ top: 0 })
+  }
+
+  const pageHref = (n: number) => {
+    const s = pageParams(n).toString()
+    return s ? `/search?${s}` : '/search'
   }
 
   const doctors  = data?.results.doctors  ?? []
@@ -147,7 +165,6 @@ export default function SearchPage() {
                 <section>
                   <h2 className="font-cairo font-bold text-lg text-gray-700 mb-3 flex items-center gap-2">
                     👨‍⚕️ الأطباء
-                    <span className="badge badge-purple">{doctors.length}</span>
                   </h2>
                   <div className="space-y-3">
                     {doctors.map((doctor) => (
@@ -195,7 +212,6 @@ export default function SearchPage() {
                 <section>
                   <h2 className="font-cairo font-bold text-lg text-gray-700 mb-3 flex items-center gap-2">
                     🏥 المراكز والصيدليات
-                    <span className="badge badge-teal">{listings.length}</span>
                   </h2>
                   <div className="space-y-3">
                     {listings.map((listing) => (
@@ -227,6 +243,8 @@ export default function SearchPage() {
                   </div>
                 </section>
               )}
+
+              <Pager page={page} pageCount={data?.pagination.pages ?? 0} href={pageHref} onChange={goToPage} />
             </>
           )}
         </div>

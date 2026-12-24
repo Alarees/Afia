@@ -2,7 +2,7 @@ import { useDocumentMeta } from '../lib/useDocumentMeta'
 // src/pages/ListingsPage.tsx
 import { useState, useEffect } from 'react'
 import { useSearchParams, useLocation } from 'react-router-dom'
-import ReactPaginate from 'react-paginate'
+import Pager from '@/components/common/Pager'
 import { useQuery } from '@tanstack/react-query'
 import { ListingCategory, MedicalSpecialty, SPECIALTY_OPTIONS, WEEK_DAYS } from '@/shared/index'
 import { listingsApi, searchApi } from '@/lib/api'
@@ -14,7 +14,6 @@ interface Props {
 }
 
 const PAGE_SIZE = 24
-const LINK = 'block min-w-10 text-center px-3 py-2 rounded-xl border border-teal-100 bg-white text-teal-700 hover:bg-teal-50 cursor-pointer'
 
 export default function ListingsPage({ category }: Props) {
   useDocumentMeta((category === 'pharmacy' ? 'الصيدليات — عافية' : 'المراكز الصحية — عافية'))
@@ -194,26 +193,7 @@ export default function ListingsPage({ category }: Props) {
             </div>
           )}
 
-          {pageCount > 1 && (
-            <ReactPaginate
-              pageCount={pageCount}
-              forcePage={Math.min(page, pageCount) - 1}
-              onPageChange={({ selected }) => goToPage(selected + 1)}
-              hrefBuilder={pageHref}
-              pageRangeDisplayed={2}
-              marginPagesDisplayed={1}
-              previousLabel="السابق"
-              nextLabel="التالي"
-              breakLabel="…"
-              containerClassName="flex flex-wrap items-center justify-center gap-1 mt-8 font-cairo text-sm"
-              pageLinkClassName={LINK}
-              previousLinkClassName={LINK}
-              nextLinkClassName={LINK}
-              breakLinkClassName="px-2 text-gray-400"
-              activeLinkClassName="!bg-teal-500 !text-white !border-teal-500"
-              disabledClassName="opacity-40 pointer-events-none"
-            />
-          )}
+          <Pager page={page} pageCount={pageCount} href={pageHref} onChange={goToPage} />
         </div>
 
         {/* الخريطة */}

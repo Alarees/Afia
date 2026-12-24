@@ -4,6 +4,7 @@ import { prisma } from '../config/database'
 import { MedicalSpecialty, ListingStatus, ListingCategory } from '@prisma/client'
 import { isAvailableNow, isAvailableOnDay, isAvailableAtPeriod, Schedule } from '../utils/schedule'
 import { categoryWhere } from '../utils/categories'
+import { parsePagination } from '../utils/validate'
 
 const router = Router()
 
@@ -30,6 +31,8 @@ router.get('/', async (req, res: Response) => {
     period,
     availableNow,
   } = req.query as Record<string, string>
+
+  const { page, limit, skip } = parsePagination(req.query, 24)
 
   const catWhere = categoryWhere(category)
   if (catWhere === null) {
@@ -77,7 +80,7 @@ router.get('/', async (req, res: Response) => {
             },
           },
         },
-        take: 10,
+        orderBy: [{ name: 'asc' }, { id: 'asc' }],
       })
     : Promise.resolve([])
 
@@ -115,7 +118,8 @@ router.get('/', async (req, res: Response) => {
         take: 1,
       },
     },
-    take: 20,
+    // الترقيم يتم بعد فلاتر الوقت، لذلك نجلب كل المطابقات بترتيب ثابت
+    orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
   })
 
   const [rawDoctors, rawListings] = await Promise.all([doctorsPromise, listingsPromise])
@@ -165,39 +169,45 @@ router.get('/', async (req, res: Response) => {
         }
       }).filter(c => !specialty || c.clinicDoctors.length > 0 || !day && !availableNow && !period)
 
-      const listingSchedules = listing.clinics.flatMap(c =>
+      const doctorSchedules = listing.clinics.flatMap(c =>
         c.clinicDoctors.map(cd => cd.schedule as Schedule | null)
       )
+      // بدون تخصص نعتمد أيضاً على مواعيد المنشأة نفسها (الصيدليات مثلاً)
+      const schedules = specialty
+        ? doctorSchedules
+        : [listing.schedule as unknown as Schedule | null, ...doctorSchedules]
 
       return {
         _resultType: 'listing' as const,
         ...listing,
         clinics,
-        isAvailableNow: listingSchedules.some(s => isAvailableNow(s)),
+        schedules,
+        isAvailableNow: schedules.some(s => isAvailableNow(s)),
         clinicsCount: listing.clinics.length,
         doctorsCount: listing.clinics.reduce((sum, c) => sum + c.clinicDoctors.length, 0),
       }
     })
     .filter(l => {
-      if ((availableNow === 'true' || day || period) && specialty) {
-        return l.clinics.some(c => c.isAvailableNow || !availableNow)
-      }
-      if (availableNow === 'true' && l.clinics.length > 0) {
-        return l.isAvailableNow
-      }
-      return true
+      if (availableNow !== 'true' && !day && !period) return true
+      return filterByTime(l.schedules.map(schedule => ({ schedule }))).length > 0
     })
+    .map(({ schedules: _schedules, ...l }) => l)
 
   // ══════════════════════════════════════
-  // ٤. الاستجابة
+  // ٤. ترقيم موحّد (الأطباء أولاً ثم المنشآت) والاستجابة
   // ══════════════════════════════════════
+  const total = doctors.length + listings.length
+  const listingsStart = Math.max(0, skip - doctors.length)
+  const listingsEnd = Math.max(0, skip + limit - doctors.length)
+
   res.json({
     query: { q, category, specialty, stateId, cityId, day, period, availableNow },
     results: {
-      doctors,
-      listings,
-      total: doctors.length + listings.length,
+      doctors: doctors.slice(skip, skip + limit),
+      listings: listings.slice(listingsStart, listingsEnd),
+      total,
     },
+    pagination: { total, page, limit, pages: Math.ceil(total / limit) },
   })
 })
 
