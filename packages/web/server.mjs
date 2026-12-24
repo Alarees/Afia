@@ -90,7 +90,7 @@ async function fetchJson(url) {
 }
 
 // يضع العنوان والوصف والروابط ووسوم الاجتماعية والبيانات المنظمة في <head>
-function renderPage({ status = 200, title, description, canonical, index, image, type = 'website', jsonLd }) {
+function renderPage({ status = 200, title, description, canonical, index, image, type = 'website', jsonLd, body }) {
   const tags = [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(description)}" />`,
@@ -114,7 +114,29 @@ function renderPage({ status = 200, title, description, canonical, index, image,
     .replace(/<title>[\s\S]*?<\/title>/, '')
     .replace(/<meta name="description"[^>]*\/>/, '')
     .replace('</head>', `    ${tags}\n  </head>`)
-  return { status, html }
+  // محتوى أساسي تقرؤه محركات البحث قبل تشغيل JavaScript، ثم يستبدله React
+  const full = body
+    ? html.replace('<div id="root"></div>', () => `<div id="root"><main style="max-width:48rem;margin:auto;padding:1rem">${body}</main></div>`)
+    : html
+  return { status, html: full }
+}
+
+const link = (href, text) => `<a href="${esc(href)}">${esc(text)}</a>`
+
+async function listBody(pathname, heading, n) {
+  const category = pathname === '/pharmacies' ? 'PHARMACY' : 'HEALTH'
+  try {
+    const res = await fetchJson(`${API}/api/v1/listings?category=${category}&page=${n}&limit=24`)
+    const items = (res.data?.data ?? []).map((l) => `<li>${link(listingPathFor(l), l.name)}</li>`).join('')
+    const pages = res.data?.pagination?.pages ?? 1
+    const nav = [
+      n > 1 && link(n === 2 ? pathname : `${pathname}?page=${n - 1}`, 'السابق'),
+      n < pages && link(`${pathname}?page=${n + 1}`, 'التالي'),
+    ].filter(Boolean).join(' | ')
+    return `<h1>${esc(heading)}</h1><ul>${items}</ul><nav>${nav}</nav>`
+  } catch {
+    return undefined
+  }
 }
 
 function listingJsonLd(l, canonical) {
@@ -162,6 +184,7 @@ async function renderListing(param, pathname) {
   } catch {
     // خطأ مؤقت في الـAPI: لا نُرجع 404 حتى لا تُحذف الصفحة من الفهرس بسبب عطل عابر
     return renderPage({
+      status: 503,
       title: 'دليل المنشآت الصحية — عافية',
       description: 'دليل المراكز الصحية والصيدليات في السودان على عافية.',
       index: false,
@@ -193,6 +216,13 @@ async function renderListing(param, pathname) {
     index: true,
     image: l.logoUrl || undefined,
     jsonLd: listingJsonLd(l, canonical),
+    body: [
+      `<h1>${esc(l.name)}</h1>`,
+      `<p>${esc(`${kind} في ${place}`)}</p>`,
+      l.address && `<p>${esc(l.address)}</p>`,
+      l.phone && `<p>${esc(`هاتف: ${l.phone}`)}</p>`,
+      `<nav>${link('/health-centers', 'المراكز الصحية')} | ${link('/pharmacies', 'الصيدليات')}</nav>`,
+    ].filter(Boolean).join(''),
   })
 }
 
@@ -296,7 +326,7 @@ const server = http.createServer(async (req, res) => {
       return send(res, 405, 'text/plain; charset=utf-8', 'Method Not Allowed', false)
     }
     const headOnly = req.method === 'HEAD'
-    const { pathname } = new URL(req.url, 'http://localhost')
+    const { pathname, searchParams } = new URL(req.url, 'http://localhost')
 
     if (pathname === '/healthz') return send(res, 200, 'text/plain; charset=utf-8', 'ok', headOnly)
     if (pathname === '/robots.txt') return send(res, 200, 'text/plain; charset=utf-8', ROBOTS, headOnly, 'public, max-age=3600')
@@ -309,11 +339,30 @@ const server = http.createServer(async (req, res) => {
 
     if (await serveStatic(pathname, req, res)) return
 
+    // توحيد الروابط المنتهية بشرطة
+    if (pathname.length > 1 && pathname.endsWith('/')) {
+      const clean = pathname.replace(/\/+$/, '')
+      if (PUBLIC_ROUTES[clean] || /^\/listing\/[^/]+$/.test(clean)) {
+        res.writeHead(301, { location: `${SITE}${clean}${new URL(req.url, 'http://localhost').search}` })
+        return res.end()
+      }
+    }
+
     let page
     if (PUBLIC_ROUTES[pathname]) {
       const m = PUBLIC_ROUTES[pathname]
-      const canonical = `${SITE}${pathname === '/' ? '/' : pathname}`
-      page = renderPage({ ...m, canonical: m.index ? canonical : undefined })
+      // صفحات الترقيم لها canonical وعنوان خاصان بها
+      const n = /^\/(health-centers|pharmacies)$/.test(pathname) ? Number(searchParams.get('page')) : 0
+      const paged = Number.isInteger(n) && n > 1
+      const canonical = `${SITE}${pathname}${paged ? `?page=${n}` : ''}`
+      const title = paged ? `${m.title} — صفحة ${n}` : m.title
+      let body
+      if (pathname === '/') {
+        body = `<h1>${esc(m.title)}</h1><p>${esc(m.description)}</p><nav>${link('/health-centers', 'المراكز الصحية')} | ${link('/pharmacies', 'الصيدليات')} | ${link('/clinics', 'العيادات')}</nav>`
+      } else if (/^\/(health-centers|pharmacies)$/.test(pathname)) {
+        body = await listBody(pathname, title, paged ? n : 1)
+      }
+      page = renderPage({ ...m, title, canonical: m.index ? canonical : undefined, body })
     } else if (/^\/listing\/[^/]+\/?$/.test(pathname)) {
       const param = safeDecode(pathname.replace(/^\/listing\//, '').replace(/\/$/, ''))
       page = await renderListing(param, pathname.replace(/\/$/, ''))
@@ -324,6 +373,7 @@ const server = http.createServer(async (req, res) => {
     } else {
       page = renderNotFound()
     }
+    if (page.status === 503) res.setHeader('retry-after', '120')
     send(res, page.status, 'text/html; charset=utf-8', page.html, headOnly)
   } catch (err) {
     console.error('request error:', err)

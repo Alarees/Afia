@@ -5,8 +5,8 @@ import { prisma } from '../config/database'
 import { authenticate, requireAdmin, optionalAuth, AuthRequest } from '../middleware/auth'
 import { uploadLogo } from '../middleware/upload'
 import { deleteFromR2 } from '../config/r2'
-import { ListingCategory, ListingStatus } from '@prisma/client'
-import { isAvailableNow } from '../utils/schedule'
+import { ListingCategory, ListingStatus, MedicalSpecialty } from '@prisma/client'
+import { isAvailableNow, isAvailableOnDay, Schedule } from '../utils/schedule'
 import { parsePagination, parseEnum, safeJsonParse, isValidSchedule } from '../utils/validate'
 import { categoryWhere } from '../utils/categories'
 
@@ -19,6 +19,9 @@ router.get('/', optionalAuth, async (req: AuthRequest, res: Response) => {
     category,
     stateId,
     cityId,
+    specialty,
+    day,
+    availableNow,
   } = req.query as Record<string, string>
 
   const { page, limit, skip } = parsePagination(req.query)
@@ -26,6 +29,10 @@ router.get('/', optionalAuth, async (req: AuthRequest, res: Response) => {
   const catWhere = categoryWhere(category)
   if (catWhere === null) {
     return res.status(400).json({ message: 'الفئة غير صالحة' })
+  }
+
+  if (specialty && !(Object.values(MedicalSpecialty) as string[]).includes(specialty)) {
+    return res.status(400).json({ message: 'التخصص غير صالح' })
   }
 
   const where: object = {
@@ -36,14 +43,42 @@ router.get('/', optionalAuth, async (req: AuthRequest, res: Response) => {
     ...(catWhere && { category: catWhere }),
     ...(stateId && { stateId }),
     ...(cityId && { cityId }),
+    ...(specialty && { clinics: { some: { specialty: specialty as MedicalSpecialty } } }),
+  }
+
+  // فلترا اليوم و"متاح الآن" يعتمدان على جداول JSON، فنحدد المعرّفات المطابقة ثم نرقّمها
+  let pageWhere: object = where
+  if (day || availableNow === 'true') {
+    const candidates = await prisma.listing.findMany({
+      where,
+      select: {
+        id: true,
+        schedule: true,
+        clinics: {
+          where: specialty ? { specialty: specialty as MedicalSpecialty } : undefined,
+          select: { clinicDoctors: { select: { schedule: true } } },
+        },
+      },
+    })
+    const matches = (s: Schedule | null) =>
+      (availableNow !== 'true' || isAvailableNow(s)) && (!day || isAvailableOnDay(s, day))
+    const ids = candidates
+      .filter((l) => {
+        const doctorSchedules = l.clinics.flatMap((c) => c.clinicDoctors.map((cd) => cd.schedule))
+        // عند اختيار تخصص نعتمد على مواعيد أطباء ذلك التخصص فقط
+        const all = specialty ? doctorSchedules : [l.schedule, ...doctorSchedules]
+        return all.some((s) => matches(s as unknown as Schedule | null))
+      })
+      .map((l) => l.id)
+    pageWhere = { id: { in: ids } }
   }
 
   const [listings, total] = await Promise.all([
     prisma.listing.findMany({
-      where,
+      where: pageWhere,
       skip,
       take: limit,
-      orderBy: { createdAt: 'desc' },
+      orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
       include: {
         state: { select: { nameAr: true } },
         city:  { select: { nameAr: true } },
@@ -53,7 +88,7 @@ router.get('/', optionalAuth, async (req: AuthRequest, res: Response) => {
         },
       },
     }),
-    prisma.listing.count({ where }),
+    prisma.listing.count({ where: pageWhere }),
   ])
 
   res.json({

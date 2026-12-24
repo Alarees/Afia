@@ -121,9 +121,6 @@ export default function HomePage() {
           <section>
             <div className="flex justify-between items-center mb-5">
               <h2 className="section-title mb-0">العروض والإعلانات المميزة</h2>
-              <button onClick={() => navigate('/promotions')} className="btn-ghost text-sm">
-                عرض الكل ←
-              </button>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {featured.map((promo) => (

@@ -65,6 +65,9 @@ export interface ListingsQuery {
   category?:    ListingCategory | 'HEALTH' | string  // HEALTH = مركز + مستشفى، وقائمة بفواصل مدعومة
   stateId?:     string
   cityId?:      string
+  specialty?:   string
+  day?:         string
+  availableNow?: boolean
   page?:        number
   limit?:       number
 }
